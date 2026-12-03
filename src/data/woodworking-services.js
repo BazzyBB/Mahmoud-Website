@@ -443,8 +443,8 @@ export const woodworkingServices = [
     "answer": "Discuss both during the design conversation. The slab shape, resin layout, intended use and base arrangement all affect the final dimensions and appearance.",
     "city": "houston",
     "related": [
+      "custom-showcases",
       "wood-staining-sealing",
-      "complex-joinery",
       "custom-desks"
     ],
     "meta": "Explore custom epoxy tables in Houston, from walnut river dining tables to mosaic designs. Discuss slab, resin, dimensions and finish with Live Wood Studio.",
@@ -653,7 +653,7 @@ export const woodworkingServices = [
     "city": "league-city",
     "related": [
       "epoxy-tables",
-      "epoxy-tables",
+      "custom-cabinets-closets",
       "outdoor-kitchens"
     ],
     "meta": "Discuss wood staining and sealing in Houston. Compare sample color, existing coatings and exposure before selecting a finish with Live Wood Studio.",
@@ -944,7 +944,7 @@ export const woodworkingServices = [
     "slug": "custom-mantels",
     "path": "/Services/custom-mantels",
     "title": "Custom Mantels",
-    "project": "custom-wood-mantel",
+    "project": "hallway-library-shelving",
     "image": "/Assets/residential/custom-wood-mantel.jpg",
     "alt": "Dark-stained wood beam mantel above a patterned tile fireplace surround",
     "photoNote": "Mantel example: stained wood beam shelf over a tiled fireplace surround.",

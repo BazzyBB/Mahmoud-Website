@@ -446,12 +446,14 @@ const serviceFocus = {
   "sugar-land": ["custom-showcases", "custom-cabinets-closets", "epoxy-tables"],
   "the-woodlands": ["libraries-custom-built-ins", "rolling-ladders", "custom-cabinets-closets"],
   kingwood: ["custom-bunk-beds", "custom-cabinets-closets", "libraries-custom-built-ins"],
-  richmond: ["remodeling", "epoxy-tables", "wood-staining-sealing"],
+  richmond: ["custom-staircases", "epoxy-tables", "wood-staining-sealing"],
   galveston: ["outdoor-kitchens", "wood-staining-sealing", "epoxy-tables"],
-  magnolia: ["custom-desks", "custom-cabinets-closets", "complex-joinery"],
+  magnolia: ["custom-desks", "custom-cabinets-closets", "epoxy-tables"],
 };
 
-export const serviceAreas = [...areas, ...additionalServiceAreas].map(area => ({ ...area, serviceSlugs: area.serviceSlugs || serviceFocus[area.key] })).map(area => ({ ...area, slug: `${area.key}-tx`, path: `/service-areas/${area.key}-tx` }));
+// Renamed services keep their earlier slugs in the focus lists above.
+const renamedServices = { 'custom-staircases': 'remodeling', 'live-edge-tables': 'epoxy-tables' };
+export const serviceAreas = [...areas, ...additionalServiceAreas].map(area => ({ ...area, serviceSlugs: (area.serviceSlugs || serviceFocus[area.key]).map(slug => renamedServices[slug] || slug) })).map(area => ({ ...area, slug: `${area.key}-tx`, path: `/service-areas/${area.key}-tx` }));
 export const featuredAreaKeys = serviceAreas.map(area => area.key);
 export const getArea = slug => serviceAreas.find(area => area.slug === slug);
 export const areaByKey = key => serviceAreas.find(area => area.key === key);

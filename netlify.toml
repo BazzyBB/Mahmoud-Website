@@ -164,11 +164,6 @@
 
 # Preserve indexed URLs after client-requested service, project and area changes.
 [[redirects]]
-  from = "/Services/live-edge-tables"
-  to = "/Services/epoxy-tables"
-  status = 301
-
-[[redirects]]
   from = "/Services/custom-staircases"
   to = "/Services/remodeling"
   status = 301
