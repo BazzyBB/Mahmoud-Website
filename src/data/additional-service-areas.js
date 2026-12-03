@@ -50,56 +50,6 @@ export const additionalServiceAreas = [
     ]
   },
   {
-    "key": "houston-heights",
-    "city": "Houston Heights",
-    "h1": "Custom Built-ins & Woodworking in Houston Heights, TX",
-    "title": "Custom Built-ins & Woodworking in Houston Heights, TX",
-    "meta": "Plan custom woodworking in Houston Heights, TX with Live Wood Studio. Explore relevant services, practical design guidance and project examples; request a quote.",
-    "heading": "New woodwork that respects existing proportions",
-    "lead": "A Houston Heights woodworking brief benefits from a close look at the details already in the room. Door casing, baseboards, ceiling lines and floor transitions help determine how built-ins, wood ceilings or a feature wall should meet an existing interior.",
-    "paragraphs": [
-      "Photograph the room from its entrance as well as straight toward the proposed wall. This makes it easier to compare the scale of shelving with windows and doors. For fitted work, note trim that stays and identify any uneven wall or ceiling conditions that may require a careful finishing detail.",
-      "Accent walls and beam details need a plan for lighting, switches and other services. Distinguish decorative woodwork from any proposed structural alteration before developing the design. For a mantel, bring the fireplace model and its clearance requirements. The portfolio provides material and joinery references without implying that the pictured work was installed in Houston Heights."
-    ],
-    "checklist": [
-      "Existing casing and baseboard profiles",
-      "Ceiling junctions and lighting positions",
-      "Decorative versus structural scope"
-    ],
-    "serviceSlugs": [
-      "libraries-custom-built-ins",
-      "accent-walls",
-      "exposed-ceilings-wood-beams"
-    ],
-    "services": [],
-    "gallery": [
-      1,
-      0
-    ],
-    "projectSlugs": [
-      "hallway-library-shelving",
-      "built-in-bench-and-storage"
-    ],
-    "nearby": [
-      "houston",
-      "cypress"
-    ],
-    "faqs": [
-      [
-        "What should I photograph for Houston Heights built-ins?",
-        "Include the full wall, adjoining door and window trim, baseboards and the ceiling junction. A room-wide view explains proportions that a close-up of the proposed cabinet location can miss."
-      ],
-      [
-        "Can new woodwork work with existing trim?",
-        "Discuss the profiles and materials that stay before selecting the new details. Physical samples and measured junctions help establish whether the new work should blend in or create a deliberate change."
-      ],
-      [
-        "What is needed for a decorative beam discussion?",
-        "Send ceiling heights, lighting and fan positions, and photographs of the full room. Clarify whether the proposed work is decorative or involves any structural change requiring separate assessment."
-      ]
-    ]
-  },
-  {
     "key": "league-city",
     "city": "League City",
     "h1": "Custom Bathroom Vanities & Cabinets in League City, TX",
@@ -178,7 +128,7 @@ export const additionalServiceAreas = [
     ],
     "projectSlugs": [
       "covered-outdoor-kitchen",
-      "breakfast-bar-and-dining-nook"
+      "floating-shelves"
     ],
     "nearby": [
       "league-city",
@@ -282,7 +232,7 @@ export const additionalServiceAreas = [
     ],
     "nearby": [
       "league-city",
-      "la-porte"
+      "alvin"
     ],
     "faqs": [
       [
@@ -300,52 +250,202 @@ export const additionalServiceAreas = [
     ]
   },
   {
-    "key": "la-porte",
-    "city": "La Porte",
-    "h1": "Custom Woodworking & Outdoor Kitchens in La Porte, TX",
-    "title": "Custom Woodworking & Outdoor Kitchens in La Porte, TX",
-    "meta": "Plan custom woodworking in La Porte, TX with Live Wood Studio. Explore relevant services, practical design guidance and project examples; request a quote.",
-    "heading": "Choose woodwork for the conditions it will face",
-    "lead": "For a La Porte woodworking project, distinguish indoor furniture from covered outdoor cabinetry at the start. Exposure, cleaning routines and access for maintenance help determine a sensible conversation about materials and finish.",
+    "key": "alvin",
+    "city": "Alvin",
+    "h1": "Custom Woodworking & Barn Doors in Alvin, TX",
+    "title": "Custom Woodworking & Barn Doors in Alvin, TX",
+    "meta": "Plan custom woodworking in Alvin, TX with Live Wood Studio. Explore barn doors, cabinetry and furniture guidance with real project photos; request a quote.",
+    "heading": "Woodwork with room to breathe",
+    "lead": "Alvin homes often have the space for woodwork with real presence: a long dining table, a wall of barn doors or a workshop-built bench that ties a room together. Start with how the space is used day to day and which pieces need to stand up to a busy household.",
     "paragraphs": [
-      "An indoor table needs a plan for seating and room circulation; outdoor cabinets also need to respond to humidity, sun and rain. Describe the proposed location and how it is sheltered. A finish does not automatically make an interior construction suitable for exterior conditions.",
-      "For outdoor cooking areas, bring appliance specifications and identify utility connections. For fitted indoor cabinets, measure the contents and note wall or trim conditions. In either case, share the delivery route at your La Porte address, including narrow gates or turns. Confirm site preparation and installation responsibilities before setting a schedule. The gallery provides real visual references without assigning those projects to a particular city."
+      "For larger rooms and open-plan layouts, scale matters as much as style. Measure the full wall or floor area a piece will occupy, then consider sight lines from adjoining rooms. A barn door, for example, needs clear wall space for its travel, while a dining table needs comfortable chair clearance on every side.",
+      "Many Alvin properties combine indoor living with garages, covered patios and outbuildings. Note whether a piece will sit in a climate-controlled room or a space that sees more humidity, because that affects material and finish choices. Share the delivery route at your Alvin address, including gates and driveways, so measurements and installation can be planned for the actual site."
     ],
     "checklist": [
-      "Indoor or outdoor location and exposure",
-      "Appliance or storage specifications",
-      "Gate widths and delivery route"
+      "Room or wall dimensions and nearby openings",
+      "Indoor, garage or covered patio location",
+      "Driveway, gate and doorway access"
     ],
     "serviceSlugs": [
-      "outdoor-kitchens",
-      "wood-staining-sealing",
+      "barn-doors",
+      "epoxy-tables",
       "custom-cabinets-closets"
     ],
     "services": [],
     "gallery": [
-      1,
-      0
+      0,
+      1
     ],
     "projectSlugs": [
-      "covered-outdoor-kitchen",
-      "natural-wood-kitchen-cabinetry"
+      "barn-doors",
+      "walnut-black-epoxy-tabletop"
     ],
     "nearby": [
-      "webster",
-      "galveston"
+      "pearland",
+      "friendswood"
     ],
     "faqs": [
       [
-        "How do I start a La Porte woodworking project?",
-        "Send photographs, rough dimensions, intended use and the project address. State whether the work is indoors or outdoors and describe any exposure or access conditions that affect the brief."
+        "What should I measure for an Alvin barn door project?",
+        "Measure the opening width and height, then the clear wall space beside it where the door will travel or swing. Photograph both sides of the opening, including switches, trim and nearby furniture."
       ],
       [
-        "Can I use an indoor cabinet design outdoors?",
-        "The appearance can be a starting point, but construction and finish must be discussed for the outdoor conditions. Share roof coverage, sunlight and rain exposure rather than assuming the same materials will suit both settings."
+        "How do I choose woodwork for an Alvin garage or patio space?",
+        "Describe how sheltered the location is and how much humidity, sun or rain it sees. Construction and finish are discussed for those conditions instead of assuming an interior design will suit every space."
       ],
       [
-        "What access information helps with delivery to La Porte?",
-        "Measure gates, doors and tight turns between unloading and the final location. Include stairs and any site restrictions so delivery and installation can be planned before dimensions are finalized."
+        "What helps with delivery to my Alvin property?",
+        "Share the route from the driveway to the final room, including gates, steps and tight turns. Confirm delivery and any installation arrangements in your proposal before scheduling."
+      ]
+    ]
+  },
+  {
+    "key": "jersey-village",
+    "city": "Jersey Village",
+    "h1": "Custom Cabinetry & Complex Joinery in Jersey Village, TX",
+    "title": "Custom Cabinetry & Complex Joinery in Jersey Village, TX",
+    "meta": "Plan custom cabinetry, furniture and complex joinery in Jersey Village, TX with Live Wood Studio. Explore real project photos and request a custom quote.",
+    "heading": "Considered details for established homes",
+    "lead": "In Jersey Village, a custom woodworking project often means improving a room that already has its own character. New cabinetry, shelving or a statement piece of furniture should feel as though it belongs, with joinery and finishes chosen to sit comfortably beside what is already there.",
+    "paragraphs": [
+      "Begin by photographing the room as it is today, including flooring, trim and any existing built-ins that will remain. These details help decide whether new work should match, complement or deliberately contrast with the surrounding finishes. Physical samples viewed in the room's own light are more reliable than photographs alone.",
+      "For furniture with visible joinery, such as a table with a curved laminated base, discuss which connections you want to feature and how the piece will be used. Weight, movement and everyday wear all influence the design. Share your Jersey Village address and access details so measurement, delivery and installation can be coordinated for the home."
+    ],
+    "checklist": [
+      "Photographs of existing trim, floors and built-ins",
+      "Joinery you want visible or concealed",
+      "Room access and furniture delivery route"
+    ],
+    "serviceSlugs": [
+      "complex-joinery",
+      "custom-cabinets-closets",
+      "floating-shelves"
+    ],
+    "services": [],
+    "gallery": [
+      0,
+      1
+    ],
+    "projectSlugs": [
+      "complex-joinery-curved-oak-base",
+      "natural-wood-kitchen-cabinetry"
+    ],
+    "nearby": [
+      "cypress",
+      "houston"
+    ],
+    "faqs": [
+      [
+        "How can new cabinetry suit my Jersey Village home?",
+        "Send photographs of existing trim, floors and doors along with the wall dimensions. Compare finish samples in the room so new cabinetry complements the surfaces that remain."
+      ],
+      [
+        "Can you build furniture with visible joinery for my Jersey Village space?",
+        "Yes. Share sketches or reference images, overall dimensions and how the piece will be used. The joinery is designed around the loads and proportions of your piece."
+      ],
+      [
+        "How do I prepare for delivery in Jersey Village?",
+        "Measure doorways, hallways and turns between parking and the final room. Note stairs or narrow entries so delivery and installation can be planned before dimensions are finalized."
+      ]
+    ]
+  },
+  {
+    "key": "spring",
+    "city": "Spring",
+    "h1": "Custom Built-ins & Wood Beams in Spring, TX",
+    "title": "Custom Built-ins & Wood Beams in Spring, TX",
+    "meta": "Plan custom built-ins, shelving and exposed wood beams in Spring, TX with Live Wood Studio. Explore real project photos and request a custom quote.",
+    "heading": "Built-ins that make a growing home work harder",
+    "lead": "Spring households often need a room to do more than one job: a living area that doubles as a library, a bedroom with sleeping space for several children or a hallway that becomes useful storage. Custom built-ins and woodwork can bring those functions together without crowding the room.",
+    "paragraphs": [
+      "List the belongings that need a home and the people who use the room before discussing layout. Books, games, bedding and sports equipment each need different depths and shelf spacing. Mark outlets, vents and windows so built-in work and lighting can be planned around them instead of interrupting them later.",
+      "Ceiling details can change how a room feels. Exposed wood beams or a wood ceiling can add warmth to a hallway or living space, but the work should distinguish decorative beams from any structural change. Share ceiling heights, light fixture positions and photographs of the full room, along with your Spring address for site measurements and installation planning."
+    ],
+    "checklist": [
+      "Inventory of items to store and who uses the room",
+      "Ceiling height, lights and vent positions",
+      "Window, outlet and switch locations"
+    ],
+    "serviceSlugs": [
+      "libraries-custom-built-ins",
+      "exposed-ceilings-wood-beams",
+      "custom-bunk-beds"
+    ],
+    "services": [],
+    "gallery": [
+      0,
+      1
+    ],
+    "projectSlugs": [
+      "hallway-library-shelving",
+      "custom-bunk-beds"
+    ],
+    "nearby": [
+      "the-woodlands",
+      "kingwood"
+    ],
+    "faqs": [
+      [
+        "What should I prepare for built-ins in my Spring home?",
+        "List what you want to store, measure the largest items and photograph the full wall. Include outlets, vents and windows so the layout can work around them."
+      ],
+      [
+        "Are exposed wood beams in Spring decorative or structural?",
+        "They can be either, and the difference matters. Clarify whether the proposed beams are decorative woodwork or part of a structural change requiring separate assessment and approval."
+      ],
+      [
+        "How do I plan a bunk room for a Spring family?",
+        "Share room dimensions, ceiling height, mattress sizes and the ages of the users. Ladder access and guardrails are planned against applicable safety guidance for your room."
+      ]
+    ]
+  },
+  {
+    "key": "rosenberg",
+    "city": "Rosenberg",
+    "h1": "Custom Furniture & Remodeling Woodwork in Rosenberg, TX",
+    "title": "Custom Furniture & Remodeling Woodwork in Rosenberg, TX",
+    "meta": "Plan custom furniture, cabinetry and remodeling woodwork in Rosenberg, TX with Live Wood Studio. Explore real project photos and request a custom quote.",
+    "heading": "Woodwork for homes being made new",
+    "lead": "Many Rosenberg projects begin with a home that is changing: a kitchen being refreshed, a room being reorganized or a new dining space that needs a table worthy of it. Custom woodwork can be planned alongside those changes so the finished room feels complete rather than assembled piece by piece.",
+    "paragraphs": [
+      "During a remodel, define the woodworking scope separately from plumbing, electrical and structural work. Identify which cabinets, shelves or trim are being replaced and which stay. Photograph the existing room before work starts, and note any wall or floor conditions that could affect how new cabinetry fits.",
+      "If the remodel creates space for a new dining table, plan the table and seating around the finished room rather than the current one. Mark the footprint with tape, test chair clearance and consider how light from windows falls across the surface. Share your Rosenberg address and the expected remodel timing so measurement, delivery and installation can be scheduled sensibly."
+    ],
+    "checklist": [
+      "Remodel scope and responsibilities of other trades",
+      "What stays, what is replaced and existing finishes",
+      "Remodel timing and access for delivery"
+    ],
+    "serviceSlugs": [
+      "remodeling",
+      "custom-kitchens",
+      "epoxy-tables"
+    ],
+    "services": [],
+    "gallery": [
+      0,
+      1
+    ],
+    "projectSlugs": [
+      "natural-wood-kitchen-cabinetry",
+      "live-edge-walnut-epoxy-river-dining-table"
+    ],
+    "nearby": [
+      "richmond",
+      "sugar-land"
+    ],
+    "faqs": [
+      [
+        "How does Live Wood Studio fit into a Rosenberg remodel?",
+        "Woodwork such as cabinetry, built-ins, shelving and trim can be planned alongside your remodel. Identify the other trades involved so responsibilities and scheduling are clear from the start."
+      ],
+      [
+        "When should I plan a custom table during a Rosenberg remodel?",
+        "Discuss it early, but confirm final dimensions against the finished room. Seating count, chair clearance and the position of lighting all influence the right size."
+      ],
+      [
+        "What helps you quote remodeling woodwork in Rosenberg?",
+        "Send photographs of the existing room, approximate dimensions and a list of what you want to change. Include your budget range and remodel timing so the scope can be defined clearly."
       ]
     ]
   }

@@ -162,6 +162,32 @@
   to = "/Assets/white-oak-retail-display-4.jpg"
   status = 301
 
+# Preserve indexed URLs after client-requested service, project and area changes.
+[[redirects]]
+  from = "/Services/custom-staircases"
+  to = "/Services/remodeling"
+  status = 301
+
+[[redirects]]
+  from = "/Gallery/breakfast-bar-and-dining-nook"
+  to = "/Gallery/floating-shelves"
+  status = 301
+
+[[redirects]]
+  from = "/Gallery/timber-garage-doors"
+  to = "/Gallery/barn-doors"
+  status = 301
+
+[[redirects]]
+  from = "/service-areas/houston-heights-tx"
+  to = "/service-areas/houston-tx"
+  status = 301
+
+[[redirects]]
+  from = "/service-areas/la-porte-tx"
+  to = "/service-areas"
+  status = 301
+
 [[redirects]]
   from = "/Services/live-edge-tables"
   to = "/Services/epoxy-tables"

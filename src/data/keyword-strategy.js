@@ -19,7 +19,7 @@ export const keywordOwners = [
   ['Custom Kitchen Cabinets Houston', '/Services/custom-kitchens'],
   ['Custom Closets Houston', '/Services/custom-cabinets-closets'],
   ['Custom Floating Shelves Houston', '/Services/floating-shelves'],
-  ['Custom Wood Staircases Houston', '/Services/custom-staircases'],
+  ['Home Remodeling Woodwork Houston', '/Services/remodeling'],
   ['Custom Bathroom Vanities Houston', '/Services/floating-vanities'],
   ['Custom Barn Doors Houston', '/Services/barn-doors'],
   ['Custom Outdoor Kitchens Houston', '/Services/outdoor-kitchens'],

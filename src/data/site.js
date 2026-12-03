@@ -7,7 +7,7 @@ export const SITE = {
   smsHref: "sms:+12812504799",
   city: "Houston",
   region: "TX",
-  serviceAreas: ["Houston", "Houston Heights", "La Porte", "Galveston", "Magnolia", "Kingwood", "Richmond", "Katy", "Sugar Land", "The Woodlands", "Spring", "Cypress", "Tomball", "Conroe", "Pearland", "Friendswood", "League City", "Webster", "Pasadena", "Missouri City", "Stafford", "Rosenberg", "Fulshear", "Bellaire", "Memorial"],
+  serviceAreas: ["Houston", "Alvin", "Jersey Village", "Galveston", "Magnolia", "Kingwood", "Richmond", "Katy", "Sugar Land", "The Woodlands", "Spring", "Cypress", "Tomball", "Conroe", "Pearland", "Friendswood", "League City", "Webster", "Pasadena", "Missouri City", "Stafford", "Rosenberg", "Fulshear", "Bellaire", "Memorial"],
   hours: [
     ["Monday – Friday", "8:00 AM – 5:00 PM"],
     ["Saturday", "9:00 AM – 3:00 PM"],

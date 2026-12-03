@@ -27,14 +27,14 @@ try {
     const nodes = schemas.flatMap(schema => schema['@graph'] || [schema]);
     const ownService = nodes.find(node => node['@type'] === 'Service' && node.url === `https://livewoodstudio.com${service.path}`);
     assert.equal(ownService?.serviceType, service.title);
-    assert.ok(ownService.areaServed.some(place => place.name === 'La Porte'));
+    assert.ok(ownService.areaServed.some(place => place.name === 'Alvin'));
     const breadcrumb = nodes.find(node => node['@type'] === 'BreadcrumbList');
     assert.equal(breadcrumb.itemListElement[1].item, 'https://livewoodstudio.com/Services');
     assert.ok(nodes.some(node => node['@type'] === 'Organization'));
     assert.ok(!nodes.some(node => node.review || node.aggregateRating || node.address));
     if (service.photoStatus === 'related') assert.match(service.photoNote, /Related/i, 'Related photos are not passed off as exact projects');
   }
-  for (const key of ['houston','cypress','the-woodlands','houston-heights','league-city','sugar-land','richmond','friendswood','katy','pearland','kingwood','webster','galveston','la-porte']) {
+  for (const key of ['houston','cypress','the-woodlands','league-city','sugar-land','richmond','friendswood','katy','pearland','kingwood','webster','galveston','alvin','jersey-village','spring','rosenberg']) {
     const area = serviceAreas.find(area => area.key === key);
     assert.ok(area, `Required service area ${key}`);
     const { body } = renderPage(area.path);

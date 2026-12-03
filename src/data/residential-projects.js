@@ -229,35 +229,65 @@ export const residentialProjects = [
     ]
   },
   {
-    "slug": "breakfast-bar-and-dining-nook",
+    "slug": "custom-wood-mantel",
     "category": "Built-ins & Storage",
-    "tag": "Dining Spaces",
-    "title": "Breakfast Bar & Dining Nook",
-    "shortTitle": "Breakfast Bar & Dining Nook",
-    "summary": "A wood-topped breakfast bar and a bright dining nook bring warm natural materials into everyday gathering spaces.",
-    "seoDescription": "A wood-topped breakfast bar and a bright dining nook bring warm natural materials into everyday gathering spaces. Explore cabinetry and woodworking with Live Wood Studio, Houston.",
+    "tag": "Fireplace Mantel",
+    "title": "Custom Wood Beam Mantel",
+    "shortTitle": "Custom Wood Beam Mantel",
+    "summary": "A dark-stained solid wood beam mantel sits above a patterned tile fireplace surround framed by white shiplap.",
+    "seoDescription": "A dark-stained solid wood beam mantel sits above a patterned tile fireplace surround framed by white shiplap. Explore woodworking with Live Wood Studio, Houston.",
+    "cover": "/Assets/residential/custom-wood-mantel.jpg",
+    "images": [
+      "/Assets/residential/custom-wood-mantel.jpg"
+    ],
+    "imageAlts": [
+      "Dark-stained wood beam mantel above a patterned tile fireplace surround"
+    ],
+    "specs": [
+      [
+        "Mantel",
+        "Dark-stained solid wood beam shelf"
+      ],
+      [
+        "Setting",
+        "Patterned tile surround and white shiplap wall"
+      ]
+    ],
+    "description": [
+      "A thick, dark-stained wood beam runs across the chimney breast above a blue and white patterned tile surround. The visible knots and grain give the mantel a rustic character that contrasts with the crisp white shiplap around it.",
+      "For a similar mantel, share the fireplace model, its clearance requirements and the wall construction. Beam size, projection and mounting height are agreed for your own fireplace rather than copied from the photograph."
+    ]
+  },
+  {
+    "slug": "floating-shelves",
+    "category": "Built-ins & Storage",
+    "tag": "Floating Shelves",
+    "title": "Floating Shelves",
+    "shortTitle": "Floating Shelves",
+    "summary": "A solid oak floating shelf runs above a dark green stone panel, carrying books and a clock between pleated wall lights.",
+    "seoDescription": "A solid oak floating shelf runs above a dark green stone panel, carrying books and a clock between pleated wall lights. Explore cabinetry and woodworking with Live Wood Studio, Houston.",
     "cover": "/Assets/residential/breakfast-bar.jpg",
     "images": [
       "/Assets/residential/breakfast-bar.jpg",
       "/Assets/residential/breakfast-nook.jpg"
     ],
     "imageAlts": [
-      "Wood breakfast bar above a dark green veined panel with woven pendant lights",
-      "Bright dining nook with upholstered bench seating and a round pedestal table"
+      "Solid oak floating shelf above a dark green veined stone panel with books, a clock and pleated wall lights",
+      "Dining nook with built-in bench seating and a floating oak shelf along the kitchen wall"
     ],
     "specs": [
       [
-        "Bar",
-        "Wood counter with dark green veined panel"
+        "Shelf",
+        "Solid oak floating shelf with a clean square edge"
       ],
       [
-        "Nook",
-        "Bench seating around a pedestal table"
+        "Setting",
+        "Above a stone-clad kitchen panel and beside a dining nook"
       ]
     ],
     "description": [
-      "The breakfast bar pairs a wood counter with a dark green veined panel and woven pendant lights. A separate dining-nook view shows upholstered bench seating around a pedestal table. The photographs illustrate two different gathering arrangements rather than a single documented installation scope.",
-      "For your room, mark the proposed table or counter footprint and check the path around it. Seating count, entry to a bench and the relationship with nearby doors are more useful planning details than a photograph alone."
+      "A single long oak shelf floats above a dark green veined stone panel, with no visible brackets interrupting the line. Books, a wall clock and pleated wall lights show how a shallow shelf can carry everyday display pieces. The second view places the same shelf in context beside a built-in dining nook.",
+      "For a similar floating shelf, decide what it will hold and measure the wall run, including outlets and switches below. Wall construction and concealed support are confirmed for your actual wall before the shelf thickness and length are finalized."
     ]
   },
   {
@@ -291,33 +321,125 @@ export const residentialProjects = [
     ]
   },
   {
-    "slug": "timber-garage-doors",
+    "slug": "barn-doors",
     "category": "Outdoor Woodwork",
-    "tag": "Exterior Woodwork",
-    "title": "Timber Garage Doors",
-    "shortTitle": "Timber Garage Doors",
-    "summary": "Golden-toned wood doors and dark hardware create a warm contrast against the garage exterior.",
-    "seoDescription": "Golden-toned wood doors and dark hardware create a warm contrast against the garage exterior. Explore cabinetry and woodworking with Live Wood Studio, Houston.",
+    "tag": "Barn Doors",
+    "title": "Barn Doors",
+    "shortTitle": "Barn Doors",
+    "summary": "Barn-style timber doors with cross-braced panels and black hardware create a warm contrast against dark brick.",
+    "seoDescription": "Barn-style timber doors with cross-braced panels and black hardware create a warm contrast against dark brick. Explore cabinetry and woodworking with Live Wood Studio, Houston.",
     "cover": "/Assets/residential/timber-garage-doors.jpg",
     "images": [
       "/Assets/residential/timber-garage-doors.jpg"
     ],
     "imageAlts": [
-      "Two golden-toned timber garage doors with black hardware and dark exterior trim"
+      "Two pairs of barn-style timber doors with cross-braced panels and black hardware on a dark brick garage"
     ],
     "specs": [
       [
         "Design",
-        "Paired timber garage doors"
+        "Paired barn-style doors with cross-braced panels"
       ],
       [
         "Details",
-        "Dark handles, hinges and surrounding trim"
+        "Black handles, hinges and surrounding trim"
       ]
     ],
     "description": [
-      "The paired timber doors use golden wood tones against dark trim, with dark handles and hinges defining the panels. The image offers an exterior wood-and-hardware reference; it does not show a barn-door rail or pocket-door mechanism.",
-      "When discussing door work, identify the actual opening, operating mechanism and weather exposure. Panel appearance is only part of the brief; hardware support, clearances and access need to suit the intended installation."
+      "Two pairs of barn-style doors use golden timber tones and classic cross-braced panels against dark brick and trim. Black handles and hinges define each leaf, and the doors are hung on hinges rather than an overhead sliding rail.",
+      "When discussing barn doors, identify the actual opening, whether the door slides or swings and the weather exposure. Panel pattern is only part of the brief; hardware support, clearances and access need to suit the intended installation."
     ]
+  },
+  {
+    "slug": "custom-bunk-beds",
+    "category": "Built-ins & Storage",
+    "tag": "Bunk Beds",
+    "title": "Custom Wood Bunk Beds",
+    "shortTitle": "Custom Bunk Beds",
+    "summary": "A solid wood bunk system with three sleeping levels, a central ladder, guardrails and individual reading lights.",
+    "cover": "/Assets/custom-wood-bunk-beds.jpg",
+    "images": [
+      "/Assets/custom-wood-bunk-beds.jpg"
+    ],
+    "imageAlts": [
+      "Custom solid wood bunk beds with three sleeping levels, a central ladder, guardrails and reading lights"
+    ],
+    "specs": [
+      [
+        "Layout",
+        "Three sleeping levels across a full wall"
+      ],
+      [
+        "Details",
+        "Central ladder, guardrails and individual reading lights"
+      ]
+    ],
+    "description": [
+      "Heavy solid wood posts and rails frame three sleeping levels across the width of the room. A central ladder serves the upper bunks, guardrails run along each raised level and individual wall lights give every sleeper a reading lamp.",
+      "For a similar bunk room, share the room dimensions, ceiling height and mattress sizes, along with the ages of the people who will use it. Ladder access, guardrail heights and structural details are planned against applicable safety guidance for your room."
+    ],
+    "seoDescription": "A solid wood bunk system with three sleeping levels, a central ladder, guardrails and individual reading lights. Explore cabinetry and woodworking with Live Wood Studio, Houston."
+  },
+  {
+    "slug": "walnut-black-epoxy-tabletop",
+    "category": "Tables",
+    "tag": "Epoxy Tables",
+    "title": "Walnut & Black Epoxy Tabletop",
+    "shortTitle": "Walnut & Black Epoxy Tabletop",
+    "summary": "A walnut slab is flattened and shaped in the workshop, then finished with a black epoxy river and filled natural voids.",
+    "cover": "/Assets/workshop-epoxy-tabletop.jpg",
+    "images": [
+      "/Assets/workshop-epoxy-tabletop.jpg",
+      "/Assets/workshop-slab-preparation.jpg"
+    ],
+    "imageAlts": [
+      "Finished walnut tabletop with a black epoxy river and filled natural voids in the studio workshop",
+      "Walnut slab sections with natural voids laid out on a flattening table in the workshop"
+    ],
+    "specs": [
+      [
+        "Materials",
+        "Walnut with black epoxy"
+      ],
+      [
+        "Details",
+        "Diagonal river and filled natural voids"
+      ]
+    ],
+    "description": [
+      "A finished walnut top shows a diagonal black epoxy river and two filled natural voids, with the grain glowing around each resin line. A second workshop photograph shows walnut slab sections with natural voids laid out on the flattening table, the stage where edges and layout are decided.",
+      "For an epoxy table of your own, bring the intended dimensions, seating count and base preference. Slab selection, resin color and finish care are discussed before the layout is fixed."
+    ],
+    "seoDescription": "A walnut slab is flattened and shaped in the workshop, then finished with a black epoxy river and filled natural voids. Explore cabinetry and woodworking with Live Wood Studio, Houston."
+  },
+  {
+    "slug": "complex-joinery-curved-oak-base",
+    "category": "Tables",
+    "tag": "Complex Joinery",
+    "title": "Complex Joinery: Curved Oak Table Base",
+    "shortTitle": "Complex Joinery: Curved Oak Base",
+    "summary": "A curved laminated oak base and angled cross brace are dry-fitted on the table saw before final assembly.",
+    "cover": "/Assets/workshop-base-assembly.jpg",
+    "images": [
+      "/Assets/workshop-base-assembly.jpg"
+    ],
+    "imageAlts": [
+      "Curved laminated oak table base with an angled cross brace dry-fitted on a workshop table saw"
+    ],
+    "specs": [
+      [
+        "Construction",
+        "Curved laminated oak with an angled cross brace"
+      ],
+      [
+        "Stage",
+        "Dry-fit before final assembly"
+      ]
+    ],
+    "description": [
+      "Thick laminations form a sweeping curved leg, joined to a straight top rail and an angled cross brace. Dry-fitting the parts on the table saw confirms the angles and how the base will carry the weight of the top before glue-up.",
+      "For a piece with complex joinery, share sketches, overall dimensions and the joints you want to feature. Wood species, loads and seasonal movement are discussed so the connections perform as well as they look."
+    ],
+    "seoDescription": "A curved laminated oak base and angled cross brace are dry-fitted on the table saw before final assembly. Explore cabinetry and woodworking with Live Wood Studio, Houston."
   }
 ];

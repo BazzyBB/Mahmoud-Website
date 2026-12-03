@@ -216,6 +216,8 @@ export const services = [
     image: a("jewelry-display-cabinets-2.jpg"),
   },
   {
+    alt: "White oak retail display table with a glass case, finger-jointed rails and black metal legs",
+    portrait: true,
     title: "Retail Display Furniture",
     text: "Showcases, display tables and casework with tempered glass and integrated LED lighting for stores and showrooms.",
     image: a("white-oak-retail-display-1.jpg"),
