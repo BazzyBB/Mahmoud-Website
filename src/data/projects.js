@@ -206,7 +206,7 @@ export const getProject = (slug) => projects.find((p) => p.slug === slug);
 
 export const services = [
   {
-    title: "Live-Edge & Epoxy River Tables",
+    title: "Custom Dining & Conference Tables",
     text: "Dining, conference and coffee tables cut from hand-selected slabs, finished to let the grain and natural edge lead.",
     image: a("walnut-epoxy-river-table-2.jpg"),
   },
@@ -218,7 +218,7 @@ export const services = [
   {
     title: "Retail Display Furniture",
     text: "Showcases, display tables and casework with tempered glass and integrated LED lighting for stores and showrooms.",
-    image: a("white-oak-retail-display-4.jpg"),
+    image: a("white-oak-retail-display-1.jpg"),
   },
   {
     title: "Custom Jewelry Workbenches",

@@ -7,8 +7,8 @@ try {
   const { serviceAreas } = await server.ssrLoadModule('/src/data/service-areas.js');
   const { getProject } = await server.ssrLoadModule('/src/data/projects.js');
   const { renderPage, INDEXABLE_PATHS } = await server.ssrLoadModule('/src/entry-server.jsx');
-  assert.equal(woodworkingServices.length, 20);
-  assert.equal(new Set(woodworkingServices.map(service => service.slug)).size, 20);
+  assert.equal(woodworkingServices.length, 19);
+  assert.equal(new Set(woodworkingServices.map(service => service.slug)).size, 19);
   const directory = renderPage('/Services').body;
   const paragraphs = new Set();
   for (const service of woodworkingServices) {
@@ -41,5 +41,5 @@ try {
     for (const slug of area.serviceSlugs) assert.ok(body.includes(`href="/Services/${slug}"`));
   }
   for (const path of ['/Services/unknown-service', '/service-areas/unknown-tx']) assert.ok(renderPage(path).head.includes('noindex'));
-  console.log('PASS: 20 service pages, original guidance, honest photo references, service schema, required communities and contextual links.');
+  console.log('PASS: 19 service pages, original guidance, honest photo references, service schema, required communities and contextual links.');
 } finally { await server.close(); }

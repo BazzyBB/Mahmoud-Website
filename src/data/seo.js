@@ -34,7 +34,7 @@ serviceAreas.forEach(area => {
   SEO_PAGES[area.path] = { title: area.title, description: area.meta };
 });
 SEO_PAGES['/privacy-policy'] = { title: 'Privacy Policy', description: 'Learn how Live Wood Studio uses quote request details and how to contact the studio about your submitted information.' };
-SEO_PAGES['/sitemap'] = { title: 'Website Sitemap', description: 'Find 20 woodworking services, client project collections, Greater Houston service-area guides and contact information for Live Wood Studio.' };
+SEO_PAGES['/sitemap'] = { title: 'Website Sitemap', description: 'Find 19 woodworking services, client project collections, Greater Houston service-area guides and contact information for Live Wood Studio.' };
 export const INDEXABLE_PATHS = Object.keys(SEO_PAGES);
 export const absoluteUrl = path => `${SITE.url}${path === '/' ? '' : path}`;
 

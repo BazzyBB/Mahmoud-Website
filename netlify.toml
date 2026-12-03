@@ -163,6 +163,11 @@
   status = 301
 
 [[redirects]]
+  from = "/Services/live-edge-tables"
+  to = "/Services/epoxy-tables"
+  status = 301
+
+[[redirects]]
   from = "/*"
   to = "/404.html"
   status = 404

@@ -441,7 +441,7 @@ export const woodworkingServices = [
     "answer": "Discuss both during the design conversation. The slab shape, resin layout, intended use and base arrangement all affect the final dimensions and appearance.",
     "city": "houston",
     "related": [
-      "live-edge-tables",
+      "custom-showcases",
       "wood-staining-sealing",
       "custom-desks"
     ],
@@ -466,59 +466,6 @@ export const woodworkingServices = [
       {
         "q": "How is an epoxy river table different from a live-edge table?",
         "a": "A river table uses resin between sections of wood. Live edge refers to the natural outline of the timber; a table may combine both features, but either can be considered separately."
-      }
-    ]
-  },
-  {
-    "slug": "live-edge-tables",
-    "path": "/Services/live-edge-tables",
-    "title": "Live Edge Tables",
-    "project": "live-edge-walnut-epoxy-river-dining-table",
-    "image": "/Assets/walnut-epoxy-river-table-1.jpg",
-    "alt": "Live-edge walnut dining table with a matching trestle base",
-    "photoNote": "Project example: live-edge walnut dining table.",
-    "summary": "Live edge tables that preserve the natural outline of the wood while fitting the seating and scale of your room.",
-    "heading": "Work with the shape nature gives the slab",
-    "paragraphs": [
-      "A natural edge varies along the length of a slab. When planning a dining table, consider its narrowest usable width as well as its widest point. The shape needs to feel comfortable at each place setting, with enough room for plates and shared serving pieces.",
-      "Walnut grain, edge character and base proportions work together. Some designs pair live edges with an epoxy river; others keep the focus on the timber. Look at the slab in relation to the room rather than expecting two natural pieces to look identical.",
-      "For delivery, measure doorways and turning points as carefully as the dining area. Share whether the table will sit upstairs or require elevator access. Agree the chosen finish and care routine so the surface is appropriate for how you plan to use it.",
-      "For custom dining tables, decide how often the full seating capacity is needed and whether everyday circulation can remain comfortable. Base placement affects knee room and the position of chairs at each end. Compare your existing chairs with the proposed top and base, then discuss a finish suited to meals and daily cleaning."
-    ],
-    "choices": [
-      "Natural edge outline and usable width",
-      "Seating count and base clearances",
-      "Delivery route and surface care"
-    ],
-    "question": "Will a new live-edge table look exactly like the photograph?",
-    "answer": "No two slabs have identical grain or outlines. The gallery establishes a design direction; the actual timber, dimensions and finish should be agreed for your piece.",
-    "city": "houston",
-    "related": [
-      "epoxy-tables",
-      "wood-staining-sealing",
-      "custom-booths"
-    ],
-    "meta": "Plan live edge and custom dining tables in Houston. Compare slab character, seating clearance and bases with real project photos from Live Wood Studio.",
-    "photoStatus": "direct",
-    "seoTitle": "Live Edge & Custom Dining Tables in Houston, TX",
-    "h1": "Live Edge & Custom Dining Tables in Houston, TX",
-    "primaryKeyword": "live edge tables Houston",
-    "supportingKeywords": [
-      "custom dining tables Houston",
-      "live edge dining tables Houston"
-    ],
-    "faqs": [
-      {
-        "q": "Will a new live-edge table look exactly like the photograph?",
-        "a": "No two slabs have identical grain or outlines. The gallery establishes a design direction; the actual timber, dimensions and finish should be agreed for your piece."
-      },
-      {
-        "q": "What affects the cost of live edge tables?",
-        "a": "The proposal depends on slab size and character, seating requirements, base design and delivery access. Send approximate dimensions, photographs and your budget range so the studio can define what is included before pricing."
-      },
-      {
-        "q": "How do I choose the dimensions of a custom dining table?",
-        "a": "Mark the tabletop outline in the room and test chairs pulled out for use. Share seating count, chair dimensions and the route around the table before settling on length and width."
       }
     ]
   },
@@ -703,7 +650,7 @@ export const woodworkingServices = [
     "city": "league-city",
     "related": [
       "epoxy-tables",
-      "live-edge-tables",
+      "custom-cabinets-closets",
       "outdoor-kitchens"
     ],
     "meta": "Discuss wood staining and sealing in Houston. Compare sample color, existing coatings and exposure before selecting a finish with Live Wood Studio.",
@@ -943,15 +890,15 @@ export const woodworkingServices = [
     "path": "/Services/custom-mantels",
     "title": "Custom Mantels",
     "project": "hallway-library-shelving",
-    "image": "/Assets/residential/hallway-library.jpg",
-    "alt": "Natural wood shelf profiles in a fitted hallway library",
-    "photoNote": "Related design reference: wood shelf proportions and finish.",
+    "image": "/Assets/residential/custom-wood-mantel.jpg",
+    "alt": "Dark-stained wood beam mantel above a patterned tile fireplace surround",
+    "photoNote": "Mantel example: stained wood beam shelf over a tiled fireplace surround.",
     "summary": "Custom wood mantels shaped around fireplace specifications, room scale and the character of your existing finishes.",
     "heading": "A focal point with the right clearances",
     "paragraphs": [
       "A mantel must relate to the fireplace as well as the room. Obtain the appliance manufacturer specifications and any applicable clearance requirements before choosing a projection or mounting height. A reference photograph cannot establish a safe distance from heat.",
       "Consider the visual weight of the shelf against the firebox and surrounding wall. A deep profile may suit one room while a slimmer line works better beside built-ins. Compare physical wood samples with the hearth material and nearby flooring.",
-      "For a Houston mantel enquiry, send the fireplace model, opening dimensions and photographs of the wall construction. The library shelf image illustrates wood character only. It is not a completed mantel project, and mounting details must be worked out for the actual site."
+      "For a Houston mantel enquiry, send the fireplace model, opening dimensions and photographs of the wall construction. Mounting details and clearances must be worked out for the actual site."
     ],
     "choices": [
       "Fireplace model and clearance requirements",
@@ -967,7 +914,7 @@ export const woodworkingServices = [
       "wood-staining-sealing"
     ],
     "meta": "Discuss custom fireplace mantels in Houston with the right profile, mounting and appliance clearances. Prepare your project brief with Live Wood Studio.",
-    "photoStatus": "related",
+    "photoStatus": "example",
     "seoTitle": "Custom Fireplace Mantels in Houston, TX",
     "h1": "Custom Fireplace Mantels in Houston, TX",
     "primaryKeyword": "custom fireplace mantels Houston",
