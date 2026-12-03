@@ -18,7 +18,7 @@ export default function Footer() {
         <li><Link to="/Services/custom-kitchens">Custom Kitchens</Link></li>
         <li><Link to="/Services/custom-cabinets-closets">Cabinets & Closets</Link></li>
         <li><Link to="/Services/libraries-custom-built-ins">Libraries & Built-ins</Link></li>
-        <li><Link to="/Services/live-edge-tables">Live Edge Tables</Link></li>
+        <li><Link to="/Services/epoxy-tables">Epoxy Tables</Link></li>
         <li><Link to="/Services">View All Services</Link></li>
       </ul></nav>
       <div className="footer-coverage"><h2>Greater Houston</h2><p>Crafted for your space. Tell us about your project and where you’re based.</p><Link className="footer-coverage-link" to="/service-areas">Explore Service Areas</Link><Link className="btn btn-primary" to="/ContactUs#quote-request">Get a Quote <Icon name="arrow" size={18} /></Link></div>

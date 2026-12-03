@@ -22,7 +22,7 @@ export default function Services() {
   return <>
     <SEOHead canonical="/Services" ogImage="/Assets/residential/kitchen-wide.jpg" jsonLd={breadcrumbs([['Home', '/'], ['Services', '/Services']])} />
     <main id="main">
-      <PageHero eyebrow="Our Services" title={t("Explore Our Houston Woodworking Services")} intro="Explore 20 custom woodworking services, plus specialist furniture, retail displays and jeweler workstations. Plan your project with Live Wood Studio." image="/Assets/residential/kitchen-wide.jpg" />
+      <PageHero eyebrow="Our Services" title={t("Explore Our Houston Woodworking Services")} intro="Explore 19 custom woodworking services, plus specialist furniture, retail displays and jeweler workstations. Plan your project with Live Wood Studio." image="/Assets/residential/kitchen-wide.jpg" />
       <section className="section"><div className="container">
         <Eyebrow>From a single piece to a fitted room</Eyebrow><h2>Custom woodworking for the way you live</h2>
         <p className="service-directory-intro">Explore <strong>custom kitchens, cabinetry and woodworking in Houston</strong>, with practical guidance and real client photography. Each service has its own design brief, project reference and quote link. Photography captions distinguish direct project examples from related design references.</p>
