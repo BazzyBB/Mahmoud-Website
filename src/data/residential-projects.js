@@ -229,6 +229,36 @@ export const residentialProjects = [
     ]
   },
   {
+    "slug": "custom-wood-mantel",
+    "category": "Built-ins & Storage",
+    "tag": "Fireplace Mantel",
+    "title": "Custom Wood Beam Mantel",
+    "shortTitle": "Custom Wood Beam Mantel",
+    "summary": "A dark-stained solid wood beam mantel sits above a patterned tile fireplace surround framed by white shiplap.",
+    "seoDescription": "A dark-stained solid wood beam mantel sits above a patterned tile fireplace surround framed by white shiplap. Explore woodworking with Live Wood Studio, Houston.",
+    "cover": "/Assets/residential/custom-wood-mantel.jpg",
+    "images": [
+      "/Assets/residential/custom-wood-mantel.jpg"
+    ],
+    "imageAlts": [
+      "Dark-stained wood beam mantel above a patterned tile fireplace surround"
+    ],
+    "specs": [
+      [
+        "Mantel",
+        "Dark-stained solid wood beam shelf"
+      ],
+      [
+        "Setting",
+        "Patterned tile surround and white shiplap wall"
+      ]
+    ],
+    "description": [
+      "A thick, dark-stained wood beam runs across the chimney breast above a blue and white patterned tile surround. The visible knots and grain give the mantel a rustic character that contrasts with the crisp white shiplap around it.",
+      "For a similar mantel, share the fireplace model, its clearance requirements and the wall construction. Beam size, projection and mounting height are agreed for your own fireplace rather than copied from the photograph."
+    ]
+  },
+  {
     "slug": "floating-shelves",
     "category": "Built-ins & Storage",
     "tag": "Floating Shelves",

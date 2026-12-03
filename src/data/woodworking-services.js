@@ -944,16 +944,16 @@ export const woodworkingServices = [
     "slug": "custom-mantels",
     "path": "/Services/custom-mantels",
     "title": "Custom Mantels",
-    "project": "hallway-library-shelving",
-    "image": "/Assets/residential/hallway-library.jpg",
-    "alt": "Natural wood shelf profiles in a fitted hallway library",
-    "photoNote": "Related design reference: wood shelf proportions and finish.",
+    "project": "custom-wood-mantel",
+    "image": "/Assets/residential/custom-wood-mantel.jpg",
+    "alt": "Dark-stained wood beam mantel above a patterned tile fireplace surround",
+    "photoNote": "Mantel example: stained wood beam shelf over a tiled fireplace surround.",
     "summary": "Custom wood mantels shaped around fireplace specifications, room scale and the character of your existing finishes.",
     "heading": "A focal point with the right clearances",
     "paragraphs": [
       "A mantel must relate to the fireplace as well as the room. Obtain the appliance manufacturer specifications and any applicable clearance requirements before choosing a projection or mounting height. A reference photograph cannot establish a safe distance from heat.",
       "Consider the visual weight of the shelf against the firebox and surrounding wall. A deep profile may suit one room while a slimmer line works better beside built-ins. Compare physical wood samples with the hearth material and nearby flooring.",
-      "For a Houston mantel enquiry, send the fireplace model, opening dimensions and photographs of the wall construction. The library shelf image illustrates wood character only. It is not a completed mantel project, and mounting details must be worked out for the actual site."
+      "For a Houston mantel enquiry, send the fireplace model, opening dimensions and photographs of the wall construction. Mounting details and clearances must be worked out for the actual site."
     ],
     "choices": [
       "Fireplace model and clearance requirements",
@@ -969,7 +969,7 @@ export const woodworkingServices = [
       "wood-staining-sealing"
     ],
     "meta": "Discuss custom fireplace mantels in Houston with the right profile, mounting and appliance clearances. Prepare your project brief with Live Wood Studio.",
-    "photoStatus": "related",
+    "photoStatus": "example",
     "seoTitle": "Custom Fireplace Mantels in Houston, TX",
     "h1": "Custom Fireplace Mantels in Houston, TX",
     "primaryKeyword": "custom fireplace mantels Houston",
