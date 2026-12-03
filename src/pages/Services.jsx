@@ -32,7 +32,7 @@ export default function Services() {
       <section className="section"><div className="container"><Eyebrow>More from the studio</Eyebrow><h2>Furniture, displays & specialist workstations</h2><p>Explore the existing collection of made-to-order furniture, retail fixtures and professional jeweler benches.</p></div></section>
       <section className="section"><div className="container service-details">
         {services.map((service, i) => <article className="service-detail" id={`service-${i + 1}`} key={service.title}>
-          <img src={img(service.image, { w: 900 })} srcSet={srcSet(service.image, [480, 900, 1300])} sizes="(max-width: 980px) 100vw, 50vw" alt={t(service.title)} loading="lazy" width="900" height="720" />
+          <img src={img(service.image, { w: 900 })} srcSet={srcSet(service.image, [480, 900, 1300])} sizes="(max-width: 980px) 100vw, 50vw" alt={t(service.alt || service.title)} loading="lazy" width="900" height={service.portrait ? 1200 : 720} className={service.portrait ? "is-portrait" : undefined} />
           <div className="service-detail-copy">
             <Eyebrow>0{t(i + 1)}{t(" / Made to order")}</Eyebrow>
             <h2>{t(service.title)}</h2><p>{t(service.text)}</p>

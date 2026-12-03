@@ -111,7 +111,7 @@ export default function Home() {
               <h2 id="services-heading">{t("Custom Woodworking Services in Greater Houston")}</h2>
               <p>{t(" Live Wood Studio creates custom wood furniture and cabinetry in Houston, TX. From a statement dining table to a fitted room or showroom, start with your space and how you use it. ")}</p>
             </div>
-            <p className="service-home-links">Plan <Link className="context-link" to="/Services/custom-kitchens">custom kitchens</Link>, <Link className="context-link" to="/Services/libraries-custom-built-ins">libraries and built-ins</Link> or <Link className="context-link" to="/Services/outdoor-kitchens">outdoor kitchens</Link> with our <strong>Houston custom woodworking studio</strong>. For <strong>custom wood furniture in Houston</strong>, compare <Link className="context-link" to="/Services/live-edge-tables">live-edge dining tables</Link> and <Link className="context-link" to="/Services/epoxy-tables">epoxy river tables</Link>. Explore <Link className="context-link" to="/Services">all 20 services</Link> for your next project.</p>
+            <p className="service-home-links">Plan <Link className="context-link" to="/Services/custom-kitchens">custom kitchens</Link>, <Link className="context-link" to="/Services/libraries-custom-built-ins">libraries and built-ins</Link> or <Link className="context-link" to="/Services/outdoor-kitchens">outdoor kitchens</Link> with our <strong>Houston custom woodworking studio</strong>. For <strong>custom wood furniture in Houston</strong>, compare <Link className="context-link" to="/Services/epoxy-tables">custom epoxy tables</Link> and <Link className="context-link" to="/Services/complex-joinery">complex joinery</Link>. Explore <Link className="context-link" to="/Services">all 20 services</Link> for your next project.</p>
             <div className="service-grid">
               {services.map((s, i) => (
                 <article className="service-card" key={s.title} data-reveal>
@@ -127,7 +127,7 @@ export default function Home() {
                     />
                   </div>
                   <div className="service-body">
-                    <h3><Link to={["/Services/live-edge-tables", "/Services/custom-cabinets-closets", "/Services/custom-showcases", "/Services#service-4", "/Gallery", "/Services"][i]}>{t(s.title)}</Link></h3>
+                    <h3><Link to={["/Services/epoxy-tables", "/Services/custom-cabinets-closets", "/Services/custom-showcases", "/Services#service-4", "/Gallery", "/Services"][i]}>{t(s.title)}</Link></h3>
                     <p>{t(s.text)}</p>
                   </div>
                 </article>

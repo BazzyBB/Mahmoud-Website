@@ -49,7 +49,7 @@ export function pageGraph(path, title, description, image) {
       '@type': 'Service', '@id': `${SITE.url}${service.path}#service`,
       name: service.title, serviceType: service.title, description: service.summary,
       url: `${SITE.url}${service.path}`, image: `${SITE.url}${service.image}`,
-      provider: { '@id': businessId }, areaServed: SITE.serviceAreas.map(name => ({ '@type': name === 'Houston Heights' ? 'Place' : 'City', name })),
+      provider: { '@id': businessId }, areaServed: SITE.serviceAreas.map(name => ({ '@type': 'City', name })),
     })),
     ...services.map((service, i) => ({
       '@type': 'Service', '@id': `${SITE.url}/Services#service-${i + 1}`,
@@ -62,7 +62,7 @@ export function pageGraph(path, title, description, image) {
     url: SITE.url, telephone: SITE.phoneHref.replace('tel:', ''),
     description: 'Houston custom woodworking studio crafting made-to-order furniture, tables, cabinetry, retail displays and jeweler benches.',
     logo: `${SITE.url}/Assets/lws-logo.png`, image: `${SITE.url}/Assets/walnut-epoxy-river-table-1.jpg`,
-    areaServed: SITE.serviceAreas.map(name => ({ '@type': name === 'Houston Heights' ? 'Place' : 'City', name })),
+    areaServed: SITE.serviceAreas.map(name => ({ '@type': 'City', name })),
     hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Custom woodworking services', url: `${SITE.url}/Services` },
   };
   const type = path === '/AboutUs' ? 'AboutPage' : path === '/ContactUs' ? 'ContactPage' : ['/Gallery', '/Services', '/service-areas'].includes(path) ? 'CollectionPage' : 'WebPage';

@@ -109,16 +109,16 @@ export const woodworkingServices = [
     "slug": "floating-shelves",
     "path": "/Services/floating-shelves",
     "title": "Floating Shelves",
-    "project": "hallway-library-shelving",
-    "image": "/Assets/residential/hallway-library.jpg",
-    "alt": "Wood library shelves lining a hallway beneath exposed beams",
-    "photoNote": "Related project: library shelving; the photo does not show concealed floating supports.",
+    "project": "floating-shelves",
+    "image": "/Assets/residential/breakfast-bar.jpg",
+    "alt": "Solid oak floating shelf above a dark green stone panel, styled with books, a wall clock and pleated wall lights",
+    "photoNote": "Project example: solid oak floating shelf above a stone-clad kitchen panel.",
     "summary": "Floating shelves designed around wall conditions, display depth and the weight of the objects you plan to keep.",
     "heading": "A clean line needs a considered support",
     "paragraphs": [
       "A floating shelf looks simple because the supporting work is hidden. Before selecting a thickness or length, identify the wall construction and what the shelf will hold. A run of books asks more of its support than a few framed photographs.",
       "For a Katy living room or kitchen, mark proposed shelf positions with tape and check them from standing and seated eye level. Consider headroom, light switches and nearby cabinet doors. Discuss concealed brackets and fastening locations before the final shelf profile is agreed.",
-      "The library project shows wood grain and shelf proportions as a starting point. Its visible shelving should not be treated as evidence of a floating installation. For floating shelves, concealed support and loading requirements are resolved separately for the actual wall."
+      "The project photograph shows a solid oak floating shelf running above a dark green stone panel, with books, a clock and wall lights arranged along its length. Use it to compare shelf thickness, overhang and how a single long run can anchor a wall. Concealed support and loading are still resolved for your actual wall construction."
     ],
     "choices": [
       "Wall construction and fixing locations",
@@ -133,8 +133,8 @@ export const woodworkingServices = [
       "custom-mantels",
       "custom-cabinets-closets"
     ],
-    "meta": "Plan custom floating shelves in Houston with the right depth, wall support and finish. Explore woodwork references and request a Live Wood Studio quote.",
-    "photoStatus": "related",
+    "meta": "Plan custom floating shelves in Houston with the right depth, wall support and finish. See a real oak floating shelf project and request a Live Wood Studio quote.",
+    "photoStatus": "direct",
     "seoTitle": "Custom Floating Shelves in Houston, TX",
     "h1": "Custom Floating Shelves in Houston, TX",
     "primaryKeyword": "custom floating shelves Houston",
@@ -170,7 +170,7 @@ export const woodworkingServices = [
     "paragraphs": [
       "Start with the wall you want people to notice and the furniture that sits against it. Slat spacing, board widths and the direction of the grain affect how a wall reads across the room. A small finish sample can help you compare the wood with existing floors and upholstery.",
       "Outlets, wall lights and screens need deliberate transitions. Record their positions before planning the pattern so electrical covers do not land awkwardly across narrow strips. Discuss access to cables and removable panels where equipment may need attention.",
-      "For a Houston Heights room, photograph existing trim and the junction with the ceiling. Keeping these relationships in the brief helps new woodwork sit comfortably within an existing interior. The accompanying wood detail offers a reference for grain and joinery while your wall pattern is developed separately."
+      "For an established Houston home, photograph existing trim and the junction with the ceiling. Keeping these relationships in the brief helps new woodwork sit comfortably within an existing interior. The accompanying wood detail offers a reference for grain and joinery while your wall pattern is developed separately."
     ],
     "choices": [
       "Wall width and ceiling transitions",
@@ -179,7 +179,7 @@ export const woodworkingServices = [
     ],
     "question": "Can an accent wall work around a television?",
     "answer": "Plan screen mounting, ventilation and cable access before laying out the wood. Share the screen size and bracket details so the wall pattern can respond to them.",
-    "city": "houston-heights",
+    "city": "houston",
     "related": [
       "floating-shelves",
       "custom-mantels",
@@ -421,16 +421,18 @@ export const woodworkingServices = [
     "slug": "epoxy-tables",
     "path": "/Services/epoxy-tables",
     "title": "Epoxy Tables",
-    "project": "live-edge-walnut-epoxy-river-dining-table",
-    "image": "/Assets/walnut-epoxy-river-table-2.jpg",
-    "alt": "Walnut dining tabletop with a metallic epoxy river",
-    "photoNote": "Project example: walnut and metallic epoxy river table.",
-    "summary": "Custom epoxy tables combining expressive wood grain with river or mosaic layouts, sized for your Houston space.",
+    "project": "walnut-black-epoxy-tabletop",
+    "image": "/Assets/workshop-epoxy-tabletop.jpg",
+    "alt": "Finished walnut tabletop with a black epoxy river and filled natural voids in the Live Wood Studio workshop",
+    "photoNote": "Project example: walnut and black epoxy tabletop photographed in the studio workshop.",
+    "summary": "Custom epoxy tables combining walnut and hardwood slabs with river, void-fill or mosaic resin layouts, sized for your Houston space.",
     "heading": "Choose the composition before the color",
     "paragraphs": [
       "An epoxy table starts with the relationship between the wood and the resin. A narrow river leaves more uninterrupted grain; a wider pour creates a stronger contrast. Compare the full tabletop outline rather than judging epoxy color from a small isolated image.",
       "Our portfolio includes a metallic river table and a mixed-hardwood mosaic. Each is a different way to arrange wood within a continuous surface. Discuss seating count, base position and chair clearance so the visual statement also works at mealtimes.",
-      "For a Houston dining room, test the proposed footprint with tape and pull chairs out before confirming dimensions. Ask about finish care, heat protection and the expected appearance of the selected wood. Photos show completed examples rather than guaranteed matches for a new slab."
+      "For a Houston dining room, test the proposed footprint with tape and pull chairs out before confirming dimensions. Ask about finish care, heat protection and the expected appearance of the selected wood. Photos show completed examples rather than guaranteed matches for a new slab.",
+      "A natural edge varies along the length of a slab. When planning a dining table, consider its narrowest usable width as well as its widest point. The shape needs to feel comfortable at each place setting, with enough room for plates and shared serving pieces.",
+      "For custom dining tables, decide how often the full seating capacity is needed and whether everyday circulation can remain comfortable. Base placement affects knee room and the position of chairs at each end. Compare your existing chairs with the proposed top and base, then discuss a finish suited to meals and daily cleaning."
     ],
     "choices": [
       "River width, color and wood composition",
@@ -441,18 +443,19 @@ export const woodworkingServices = [
     "answer": "Discuss both during the design conversation. The slab shape, resin layout, intended use and base arrangement all affect the final dimensions and appearance.",
     "city": "houston",
     "related": [
-      "live-edge-tables",
       "wood-staining-sealing",
+      "complex-joinery",
       "custom-desks"
     ],
-    "meta": "Explore epoxy river tables in Houston through real walnut and mosaic projects. Discuss resin layout, dimensions and finishes with Live Wood Studio.",
+    "meta": "Explore custom epoxy tables in Houston, from walnut river dining tables to mosaic designs. Discuss slab, resin, dimensions and finish with Live Wood Studio.",
     "photoStatus": "direct",
-    "seoTitle": "Epoxy River Tables in Houston, TX",
-    "h1": "Epoxy River Tables in Houston, TX",
+    "seoTitle": "Custom Epoxy Tables in Houston, TX",
+    "h1": "Custom Epoxy Tables in Houston, TX",
     "primaryKeyword": "epoxy river tables Houston",
     "supportingKeywords": [
-      "custom epoxy tables Houston",
-      "walnut resin tables Houston"
+      "epoxy river tables Houston",
+      "live edge epoxy dining tables Houston",
+      "custom dining tables Houston"
     ],
     "faqs": [
       {
@@ -470,72 +473,19 @@ export const woodworkingServices = [
     ]
   },
   {
-    "slug": "live-edge-tables",
-    "path": "/Services/live-edge-tables",
-    "title": "Live Edge Tables",
-    "project": "live-edge-walnut-epoxy-river-dining-table",
-    "image": "/Assets/walnut-epoxy-river-table-1.jpg",
-    "alt": "Live-edge walnut dining table with a matching trestle base",
-    "photoNote": "Project example: live-edge walnut dining table.",
-    "summary": "Live edge tables that preserve the natural outline of the wood while fitting the seating and scale of your room.",
-    "heading": "Work with the shape nature gives the slab",
-    "paragraphs": [
-      "A natural edge varies along the length of a slab. When planning a dining table, consider its narrowest usable width as well as its widest point. The shape needs to feel comfortable at each place setting, with enough room for plates and shared serving pieces.",
-      "Walnut grain, edge character and base proportions work together. Some designs pair live edges with an epoxy river; others keep the focus on the timber. Look at the slab in relation to the room rather than expecting two natural pieces to look identical.",
-      "For delivery, measure doorways and turning points as carefully as the dining area. Share whether the table will sit upstairs or require elevator access. Agree the chosen finish and care routine so the surface is appropriate for how you plan to use it.",
-      "For custom dining tables, decide how often the full seating capacity is needed and whether everyday circulation can remain comfortable. Base placement affects knee room and the position of chairs at each end. Compare your existing chairs with the proposed top and base, then discuss a finish suited to meals and daily cleaning."
-    ],
-    "choices": [
-      "Natural edge outline and usable width",
-      "Seating count and base clearances",
-      "Delivery route and surface care"
-    ],
-    "question": "Will a new live-edge table look exactly like the photograph?",
-    "answer": "No two slabs have identical grain or outlines. The gallery establishes a design direction; the actual timber, dimensions and finish should be agreed for your piece.",
-    "city": "houston",
-    "related": [
-      "epoxy-tables",
-      "wood-staining-sealing",
-      "custom-booths"
-    ],
-    "meta": "Plan live edge and custom dining tables in Houston. Compare slab character, seating clearance and bases with real project photos from Live Wood Studio.",
-    "photoStatus": "direct",
-    "seoTitle": "Live Edge & Custom Dining Tables in Houston, TX",
-    "h1": "Live Edge & Custom Dining Tables in Houston, TX",
-    "primaryKeyword": "live edge tables Houston",
-    "supportingKeywords": [
-      "custom dining tables Houston",
-      "live edge dining tables Houston"
-    ],
-    "faqs": [
-      {
-        "q": "Will a new live-edge table look exactly like the photograph?",
-        "a": "No two slabs have identical grain or outlines. The gallery establishes a design direction; the actual timber, dimensions and finish should be agreed for your piece."
-      },
-      {
-        "q": "What affects the cost of live edge tables?",
-        "a": "The proposal depends on slab size and character, seating requirements, base design and delivery access. Send approximate dimensions, photographs and your budget range so the studio can define what is included before pricing."
-      },
-      {
-        "q": "How do I choose the dimensions of a custom dining table?",
-        "a": "Mark the tabletop outline in the room and test chairs pulled out for use. Share seating count, chair dimensions and the route around the table before settling on length and width."
-      }
-    ]
-  },
-  {
     "slug": "custom-bunk-beds",
     "path": "/Services/custom-bunk-beds",
     "title": "Custom Bunk Beds",
-    "project": "wardrobe-and-concealed-storage",
-    "image": "/Assets/residential/walk-in-wardrobe.jpg",
-    "alt": "Fitted wardrobe with drawers and hanging space",
-    "photoNote": "Related design reference: fitted bedroom storage.",
+    "project": "custom-bunk-beds",
+    "image": "/Assets/custom-wood-bunk-beds.jpg",
+    "alt": "Custom solid wood bunk beds with three sleeping levels, a central ladder, guardrails and reading lights",
+    "photoNote": "Project example: solid wood bunk beds with three sleeping levels and a central ladder.",
     "summary": "Custom bunk beds planned around room dimensions, mattress specifications, access and the needs of the intended users.",
     "heading": "Start with the room and its occupants",
     "paragraphs": [
       "Bunk beds require more than fitting two mattresses into a footprint. Ceiling clearance, access to the upper bed and the location of windows and fans shape the layout. Share the ages of intended users and the exact mattress specifications at the start of the discussion.",
       "Guardrails, openings, ladder access and structural requirements need deliberate review against applicable safety standards. These details should not be inferred from a reference image. Agree the design, intended use and installation responsibilities before fabrication.",
-      "Built-in drawers or neighboring wardrobes may add useful storage, but they should not obstruct access or emergency routes. The photograph here is related bedroom cabinetry, not a bunk-bed installation. Use the storage details to discuss how adjacent cabinetry could relate to the proposed sleeping area."
+      "Built-in drawers or neighboring wardrobes may add useful storage, but they should not obstruct access or emergency routes. The project photograph shows a solid wood bunk system with three sleeping levels, a central ladder, guardrails and individual reading lights. Use it to discuss timber proportions and layout, then confirm safety details for your own room and users."
     ],
     "choices": [
       "Ceiling height and mattress specifications",
@@ -551,7 +501,7 @@ export const woodworkingServices = [
       "custom-desks"
     ],
     "meta": "Discuss custom bunk beds in Houston with room plans, mattress details and safety requirements. Prepare a measured design brief with Live Wood Studio.",
-    "photoStatus": "related",
+    "photoStatus": "direct",
     "seoTitle": "Custom Bunk Beds in Houston, TX",
     "h1": "Custom Bunk Beds in Houston, TX",
     "primaryKeyword": "custom bunk beds Houston",
@@ -703,7 +653,7 @@ export const woodworkingServices = [
     "city": "league-city",
     "related": [
       "epoxy-tables",
-      "live-edge-tables",
+      "epoxy-tables",
       "outdoor-kitchens"
     ],
     "meta": "Discuss wood staining and sealing in Houston. Compare sample color, existing coatings and exposure before selecting a finish with Live Wood Studio.",
@@ -731,19 +681,71 @@ export const woodworkingServices = [
     ]
   },
   {
+    "slug": "complex-joinery",
+    "path": "/Services/complex-joinery",
+    "title": "Complex Joinery",
+    "project": "complex-joinery-curved-oak-base",
+    "image": "/Assets/workshop-base-assembly.jpg",
+    "alt": "Curved laminated oak table base with an angled cross brace being dry-fitted on a workshop table saw",
+    "photoNote": "Project example: curved laminated oak table base during assembly in the studio workshop.",
+    "summary": "Complex joinery for furniture and architectural woodwork: curved laminations, angled braces and precise connections designed to be seen.",
+    "heading": "Connections designed to carry weight and to be admired",
+    "paragraphs": [
+      "Some pieces depend on joints that are as visible as the wood itself. Curved laminated legs, angled cross braces and multi-part bases need to be worked out before a single board is cut. Share the piece you have in mind, its overall dimensions and the loads it needs to carry so the joinery can be designed around real use.",
+      "The workshop photograph shows a curved oak base dry-fitted with an angled brace before final assembly. Dry-fitting confirms angles, alignment and how each part bears weight. For your project, discuss which connections should remain visible, which should be concealed and how the joinery relates to the tabletop, cabinet or frame it supports.",
+      "Wood species, grain direction and seasonal movement all influence how a complex joint performs over time. Compare oak, walnut and mixed hardwoods for strength and appearance, and agree how the finished joinery will be protected. Precise work takes planning, so share your preferred timing early in the conversation."
+    ],
+    "choices": [
+      "Sketches, inspiration photos and overall dimensions",
+      "Visible or concealed joinery preferences",
+      "Wood species, loads and finish requirements"
+    ],
+    "question": "What information helps you plan complex joinery?",
+    "answer": "Send sketches or inspiration photos, the overall dimensions and how the piece will be used. Note which joints you want to feature so the design can be planned around them.",
+    "city": "jersey-village",
+    "related": [
+      "epoxy-tables",
+      "custom-desks",
+      "wood-staining-sealing"
+    ],
+    "meta": "Discuss complex joinery in Houston: curved laminations, angled braces and precise furniture bases. Plan your custom piece with Live Wood Studio.",
+    "photoStatus": "direct",
+    "seoTitle": "Complex Joinery & Custom Furniture Bases in Houston, TX",
+    "h1": "Complex Joinery in Houston, TX",
+    "primaryKeyword": "complex joinery Houston",
+    "supportingKeywords": [
+      "custom furniture joinery Houston",
+      "curved laminated table bases"
+    ],
+    "faqs": [
+      {
+        "q": "What information helps you plan complex joinery?",
+        "a": "Send sketches or inspiration photos, the overall dimensions and how the piece will be used. Note which joints you want to feature so the design can be planned around them."
+      },
+      {
+        "q": "What affects the cost of complex joinery?",
+        "a": "The proposal depends on the number and type of joints, curved or angled components, wood species and finishing. Send approximate dimensions, reference images and your budget range so the studio can define what is included before pricing."
+      },
+      {
+        "q": "Can complex joinery be combined with an epoxy or live-edge top?",
+        "a": "Yes. The base and the top should be designed together so the joinery supports the weight and proportions of the slab. Discuss the tabletop dimensions and finish before the base geometry is fixed."
+      }
+    ]
+  },
+  {
     "slug": "barn-doors",
     "path": "/Services/barn-doors",
     "title": "Barn Doors",
-    "project": "timber-garage-doors",
+    "project": "barn-doors",
     "image": "/Assets/residential/timber-garage-doors.jpg",
-    "alt": "Timber garage doors with dark hardware and exterior trim",
-    "photoNote": "Related exterior door example; these garage doors are not barn doors.",
-    "summary": "Custom barn doors planned with the wall space, rail support and clearances needed for a sliding door installation.",
+    "alt": "Barn-style timber doors with cross-braced panels and black hardware",
+    "photoNote": "Project example: barn-style timber doors with cross-braced panels and black hardware.",
+    "summary": "Custom barn doors with cross-braced timber panels, planned with the wall space, hardware and clearances your opening needs.",
     "heading": "A sliding door needs room beside the opening",
     "paragraphs": [
       "A barn door travels along the face of a wall. Measure the clear wall space on the opening side, including switches, trim and furniture that could interrupt the travel. The panel must overlap the opening appropriately without making nearby routes awkward.",
       "Rail fastening, panel weight and floor guides should follow the selected hardware requirements. Discuss soft-close options and the handle position together with the surrounding trim. A sliding panel may not provide the same acoustic or privacy performance as a tightly closing hinged door.",
-      "For a Pearland room, send views of both sides of the opening and the proposed parking area. The supplied timber garage doors are shown only as a wood-and-hardware reference. They are not a barn-door project or evidence of sliding-door hardware."
+      "For a Pearland room, send views of both sides of the opening and the proposed parking area. The project photograph shows paired barn-style timber doors with cross-braced panels and black hardware on a hinged exterior installation. Use it to discuss panel pattern, color and hardware; a sliding interior barn door needs its own rail and clearance plan."
     ],
     "choices": [
       "Clear wall space beside the opening",
@@ -758,8 +760,8 @@ export const woodworkingServices = [
       "wood-staining-sealing",
       "accent-walls"
     ],
-    "meta": "Plan custom barn doors in Houston with space for panel travel, rail support and trim. Share your opening dimensions with Live Wood Studio for a quote.",
-    "photoStatus": "related",
+    "meta": "Plan custom barn doors in Houston with cross-braced timber panels, sliding or hinged hardware and trim. Share your opening dimensions with Live Wood Studio.",
+    "photoStatus": "direct",
     "seoTitle": "Custom Barn Doors in Houston, TX",
     "h1": "Custom Barn Doors in Houston, TX",
     "primaryKeyword": "custom barn doors Houston",
@@ -804,7 +806,7 @@ export const woodworkingServices = [
     ],
     "question": "Are decorative beams the same as structural beams?",
     "answer": "No. A decorative element changes appearance, while a structural beam carries loads. Define the scope and obtain the required assessment before altering any load-bearing construction.",
-    "city": "houston-heights",
+    "city": "spring",
     "related": [
       "accent-walls",
       "libraries-custom-built-ins",
@@ -835,54 +837,54 @@ export const woodworkingServices = [
     ]
   },
   {
-    "slug": "custom-staircases",
-    "path": "/Services/custom-staircases",
-    "title": "Custom Staircases",
-    "project": "hallway-library-shelving",
-    "image": "/Assets/residential/library-detail.jpg",
-    "alt": "Wood joinery and ceiling details beside library shelving",
-    "photoNote": "Related design reference: wood joinery and ceiling details.",
-    "summary": "Custom staircase woodworking planned around measured geometry, handrail details and the requirements of the project.",
-    "heading": "Every step depends on the complete layout",
+    "slug": "remodeling",
+    "path": "/Services/remodeling",
+    "title": "Remodeling",
+    "project": "natural-wood-kitchen-cabinetry",
+    "image": "/Assets/residential/kitchen-corner.jpg",
+    "alt": "Natural wood kitchen cabinetry with a dark green veined backsplash",
+    "photoNote": "Related project: natural wood kitchen cabinetry, shown as a reference for interior remodeling woodwork.",
+    "summary": "Interior remodeling woodwork for Greater Houston homes, from replacing cabinetry and built-ins to new trim, shelving and finished wood details.",
+    "heading": "Remodeling that starts with how the room should work",
     "paragraphs": [
-      "A staircase is a circulation system as well as a visual feature. Rise, run, headroom and landings must be considered together. Begin with measured plans or an existing stair survey rather than selecting tread dimensions from a photograph.",
-      "For a Richmond staircase project, describe whether the work involves replacing wood finishes, changing rails or creating a new stair. Structural and code requirements vary with that scope. Agree who provides drawings, engineering or permit coordination where required.",
-      "Timber color, nosing profiles and the relationship to adjacent floors can be discussed once the geometry is understood. The photograph is a related woodwork detail, not a staircase installation. Use it to discuss timber tone and the relationship between new joinery and existing interior finishes."
+      "A remodel succeeds when the new woodwork solves the problems of the existing room. Begin with what frustrates you about the space today: storage that does not fit, worn cabinetry, awkward circulation or finishes that no longer suit the house. Photographs and approximate dimensions of the current layout give the conversation a practical starting point.",
+      "For a Richmond kitchen, bathroom or living-area remodel, separate the woodworking scope from work by other trades. Cabinetry, built-ins, shelving, trim and wood surfaces can be planned together, while plumbing, electrical, structural changes and permits need to be identified and assigned early. A clear division of responsibilities keeps the schedule and the proposal realistic.",
+      "Removal of existing cabinets, wall conditions behind them and floor levels can affect how new work fits. Discuss what stays in place, what is replaced and how new finishes meet existing floors and trim. The kitchen photograph is a related cabinetry reference rather than a documented remodel, so use it to discuss materials and proportions for your own rooms."
     ],
     "choices": [
-      "Existing stair survey or measured plans",
-      "Handrail, tread and landing details",
-      "Structural scope and approval responsibilities"
+      "Photographs and dimensions of the existing room",
+      "What stays, what is removed and what is replaced",
+      "Responsibilities for plumbing, electrical and permits"
     ],
-    "question": "Can you quote a staircase from inspiration photos alone?",
-    "answer": "Reference photos help describe the style, but a quote also needs measured geometry and a defined scope. Confirm assessment, drawings and any approval requirements before fabrication.",
+    "question": "What should I send for a remodeling woodwork quote?",
+    "answer": "Send photographs of the existing room, approximate dimensions and a list of what you want to change. Identify other trades involved so the woodworking scope can be defined clearly.",
     "city": "richmond",
     "related": [
-      "wood-staining-sealing",
-      "exposed-ceilings-wood-beams",
-      "custom-cabinets-closets"
+      "custom-kitchens",
+      "custom-cabinets-closets",
+      "floating-vanities"
     ],
-    "meta": "Plan custom wood staircases in Houston with measured geometry, tread details and a defined scope. Discuss your project requirements with Live Wood Studio.",
+    "meta": "Plan remodeling woodwork in Houston: replacement cabinetry, built-ins, shelving and trim. Define your remodel scope with Live Wood Studio.",
     "photoStatus": "related",
-    "seoTitle": "Custom Wood Staircases in Houston, TX",
-    "h1": "Custom Wood Staircases in Houston, TX",
-    "primaryKeyword": "custom wood staircases Houston",
+    "seoTitle": "Home Remodeling Woodwork & Cabinetry in Houston, TX",
+    "h1": "Remodeling & Custom Woodwork in Houston, TX",
+    "primaryKeyword": "remodeling woodwork Houston",
     "supportingKeywords": [
-      "custom stair treads Houston",
-      "wood staircase design"
+      "kitchen remodeling cabinetry Houston",
+      "home remodel built-ins Houston"
     ],
     "faqs": [
       {
-        "q": "Can you quote a staircase from inspiration photos alone?",
-        "a": "Reference photos help describe the style, but a quote also needs measured geometry and a defined scope. Confirm assessment, drawings and any approval requirements before fabrication."
+        "q": "What should I send for a remodeling woodwork quote?",
+        "a": "Send photographs of the existing room, approximate dimensions and a list of what you want to change. Identify other trades involved so the woodworking scope can be defined clearly."
       },
       {
-        "q": "What affects the cost of custom staircases?",
-        "a": "The proposal depends on stair geometry, tread and rail details, structural scope and site installation. Send approximate dimensions, photographs and your budget range so the studio can define what is included before pricing."
+        "q": "What affects the cost of remodeling woodwork?",
+        "a": "The proposal depends on the amount of cabinetry and built-in work, removal of existing pieces, material and finish selections and site installation. Send photographs and your budget range so the studio can define what is included before pricing."
       },
       {
-        "q": "Can new wood stair details match the adjoining floor?",
-        "a": "Compare physical samples with the existing floor under the actual lighting. Species, age and finish affect the appearance; agree a sample while keeping stair requirements separate from color selection."
+        "q": "Can new cabinetry match the rest of my home during a remodel?",
+        "a": "Compare physical wood and finish samples with existing floors, doors and trim under the room's lighting. Agree a sample before fabrication so the new work sits comfortably with what remains."
       }
     ]
   },

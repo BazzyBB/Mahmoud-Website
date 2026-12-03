@@ -2,9 +2,9 @@ import { additionalServiceAreas } from "./additional-service-areas";
 
 export const coverageNotice = 'Serving Greater Houston, from Galveston to Magnolia and Kingwood to Richmond. Share your project address to coordinate site measurements, delivery and installation.';
 export const areaGroups = [
-  { title: 'Houston & Northwest', cities: ['houston', 'houston-heights', 'cypress', 'katy'] },
-  { title: 'North & West Houston', cities: ['the-woodlands', 'kingwood', 'magnolia', 'sugar-land', 'richmond'] },
-  { title: 'South Houston & the Coast', cities: ['pearland', 'friendswood', 'league-city', 'webster', 'la-porte', 'galveston'] },
+  { title: 'Houston & Northwest', cities: ['houston', 'cypress', 'jersey-village', 'katy'] },
+  { title: 'North & West Houston', cities: ['the-woodlands', 'spring', 'kingwood', 'magnolia', 'sugar-land', 'richmond', 'rosenberg'] },
+  { title: 'South Houston & the Coast', cities: ['pearland', 'friendswood', 'league-city', 'webster', 'alvin', 'galveston'] },
 ];
 const areas = [
   {
@@ -441,14 +441,14 @@ const areas = [
   }
 ];
 const serviceFocus = {
-  houston: ["custom-kitchens", "live-edge-tables", "custom-mantels"],
+  houston: ["custom-kitchens", "epoxy-tables", "custom-mantels"],
   katy: ["floating-shelves", "custom-cabinets-closets", "custom-desks"],
   "sugar-land": ["custom-showcases", "custom-cabinets-closets", "epoxy-tables"],
   "the-woodlands": ["libraries-custom-built-ins", "rolling-ladders", "custom-cabinets-closets"],
   kingwood: ["custom-bunk-beds", "custom-cabinets-closets", "libraries-custom-built-ins"],
-  richmond: ["custom-staircases", "live-edge-tables", "wood-staining-sealing"],
-  galveston: ["outdoor-kitchens", "wood-staining-sealing", "live-edge-tables"],
-  magnolia: ["custom-desks", "custom-cabinets-closets", "live-edge-tables"],
+  richmond: ["remodeling", "epoxy-tables", "wood-staining-sealing"],
+  galveston: ["outdoor-kitchens", "wood-staining-sealing", "epoxy-tables"],
+  magnolia: ["custom-desks", "custom-cabinets-closets", "complex-joinery"],
 };
 
 export const serviceAreas = [...areas, ...additionalServiceAreas].map(area => ({ ...area, serviceSlugs: area.serviceSlugs || serviceFocus[area.key] })).map(area => ({ ...area, slug: `${area.key}-tx`, path: `/service-areas/${area.key}-tx` }));
