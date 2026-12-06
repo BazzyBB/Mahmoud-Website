@@ -9,13 +9,13 @@ const existingProjects = [
   {
     slug: "live-edge-walnut-epoxy-river-dining-table",
     category: "Tables",
-    tag: "Live-Edge Tables",
-    title: "Live-Edge Walnut Dining Table with Metallic Epoxy River",
-    shortTitle: "Live-Edge Walnut River Table",
+    tag: "Epoxy Tables",
+    title: "Walnut Epoxy River Dining Table",
+    shortTitle: "Walnut Epoxy River Table",
     summary:
       "American black walnut slab with a metallic black-and-gold epoxy river, live edges and a matching walnut trestle base.",
     seoDescription:
-      "Custom live-edge dining table in American black walnut with a metallic black and gold epoxy river, handcrafted in Houston, TX by Live Wood Studio.",
+      "Custom epoxy river dining table in American black walnut with a metallic black and gold epoxy river and live edges, handcrafted in Houston, TX by Live Wood Studio.",
     cover: a("walnut-epoxy-river-table-1.jpg"),
     images: ["walnut-epoxy-river-table-1.jpg", "walnut-epoxy-river-table-2.jpg", "walnut-epoxy-river-table-3.jpg", "walnut-epoxy-river-table-4.jpg", "walnut-epoxy-river-table-5.jpg", "walnut-epoxy-river-table-6.jpg"].map(a),
     specs: [
