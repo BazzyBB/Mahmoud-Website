@@ -684,7 +684,7 @@ export const woodworkingServices = [
     "slug": "complex-joinery",
     "path": "/Services/complex-joinery",
     "title": "Complex Joinery",
-    "project": "complex-joinery-curved-oak-base",
+    "project": "live-edge-walnut-epoxy-river-dining-table",
     "image": "/Assets/workshop-base-assembly.jpg",
     "alt": "Curved laminated oak table base with an angled cross brace being dry-fitted on a workshop table saw",
     "photoNote": "Project example: curved laminated oak table base during assembly in the studio workshop.",

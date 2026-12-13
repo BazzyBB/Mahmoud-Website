@@ -326,7 +326,6 @@ export const additionalServiceAreas = [
       1
     ],
     "projectSlugs": [
-      "complex-joinery-curved-oak-base",
       "natural-wood-kitchen-cabinetry"
     ],
     "nearby": [
