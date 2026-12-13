@@ -61,6 +61,6 @@ export default function QuoteRequestForm({ compact = false }) {
             <button className="submit-button" type="submit" disabled={state.loading}>{t(state.loading ? 'Saving your request…' : 'Send my project request')}</button><p className="quote-submit-note">A conversation about your project, with no obligation to proceed.</p></div>
           </fieldset>
         </form>
-        <p className="contact-call">{t("Prefer to talk? ")}<a className="context-link" href={SITE.phoneHref}>{t(SITE.phoneDisplay)}</a></p>
+        <p className="contact-call">{t("Talk or text: ")}<a className="context-link" href={SITE.phoneHref}>{t(SITE.phoneDisplay)}</a></p>
       </div>);
 }

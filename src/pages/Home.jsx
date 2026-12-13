@@ -206,7 +206,7 @@ export default function Home() {
               <Eyebrow>Get a Custom Quote</Eyebrow>
               <h2 id="quick-quote-heading">{t("A custom piece.")}<br /><em>{t("A quick conversation.")}</em></h2>
               <p>{t("Request a quick quote for your table, cabinetry or display. Tell us what you have in mind and our Houston studio can discuss materials, dimensions and next steps with you.")}</p>
-              <a className="text-link" href={SITE.phoneHref}>{t("Prefer to talk? ")}{t(SITE.phoneDisplay)}</a>
+              <a className="text-link" href={SITE.phoneHref}>{t("Talk or text: ")}{t(SITE.phoneDisplay)}</a>
             </div>
             <QuoteRequestForm compact />
           </div>
