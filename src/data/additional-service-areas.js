@@ -19,7 +19,7 @@ export const additionalServiceAreas = [
     "serviceSlugs": [
       "custom-cabinets-closets",
       "custom-kitchens",
-      "wood-staining-sealing"
+      "custom-mantels"
     ],
     "services": [],
     "gallery": [
@@ -69,7 +69,7 @@ export const additionalServiceAreas = [
     "serviceSlugs": [
       "floating-vanities",
       "custom-cabinets-closets",
-      "wood-staining-sealing"
+      "custom-mantels"
     ],
     "services": [],
     "gallery": [
@@ -119,7 +119,7 @@ export const additionalServiceAreas = [
     "serviceSlugs": [
       "outdoor-kitchens",
       "custom-booths",
-      "wood-staining-sealing"
+      "custom-mantels"
     ],
     "services": [],
     "gallery": [
