@@ -1,5 +1,4 @@
 export const statuses = ['new', 'contacted', 'completed'] as const;
-export const projectTypes = ['Live-edge & epoxy tables', 'Cabinets & built-ins', 'Jewelry & retail displays', 'Jeweler benches', 'Other'] as const;
 export const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
 export function validateSubmission(input: unknown) {
@@ -19,8 +18,7 @@ export function validateSubmission(input: unknown) {
   if (phoneNumber && !/^[+\d\s().-]+$/.test(phoneNumber)) throw new Error('Please check your phone number.');
   const subject = field('subject', 0, 200);
   const message = field('message', 10, 5000);
-  const projectType = field('projectType', 1, 80);
-  if (!projectTypes.includes(projectType as typeof projectTypes[number])) throw new Error('Please choose a project type.');
+  const projectType = field('projectType', 0, 80) || 'Other';
   return { submissionId, name, email, phoneNumber, subject, message, projectType };
 }
 
