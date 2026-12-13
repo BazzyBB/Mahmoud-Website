@@ -840,7 +840,7 @@ fieldset:disabled{opacity:.65}
 .workshop-heading{display:grid;grid-template-columns:1.15fr 1fr;gap:70px;align-items:end;margin-bottom:52px}
 .workshop-heading h2{max-width:580px}.workshop-heading>p{max-width:480px;font-size:15px}
 .workshop-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px 50px;align-items:start}
-.workshop-photo{min-width:0}.workshop-photo:first-child{grid-row:span 2}
+.workshop-photo{min-width:0}.workshop-photo:first-child,.workshop-photo--tall{grid-row:span 2}
 .workshop-photo>a{display:block;position:relative;background:var(--dark)}
 .workshop-photo img{width:100%;height:auto}
 .workshop-view{display:block;padding:10px 16px;color:var(--paper);font-size:11px;letter-spacing:.06em;text-align:right;transition:color .2s}
@@ -851,7 +851,7 @@ fieldset:disabled{opacity:.65}
 .workshop-photo figcaption p{font-size:14px;line-height:1.8;max-width:440px}
 .workshop-story .text-link{margin-top:36px}.home-workshop-link{margin-top:12px}
 @media(max-width:1000px){.workshop-heading{gap:35px}.workshop-grid{gap:32px}}
-@media(max-width:700px){.workshop-heading{grid-template-columns:1fr;gap:24px;margin-bottom:32px}.workshop-grid{grid-template-columns:1fr;gap:38px}.workshop-photo:first-child{grid-row:auto}.workshop-photo figcaption{gap:14px}}
+@media(max-width:700px){.workshop-heading{grid-template-columns:1fr;gap:24px;margin-bottom:32px}.workshop-grid{grid-template-columns:1fr;gap:38px}.workshop-photo:first-child,.workshop-photo--tall{grid-row:auto}.workshop-photo figcaption{gap:14px}}
 
 /* Homepage photo gallery */
 .home-gallery{background:#eae6db;border-bottom:1px solid var(--line)}

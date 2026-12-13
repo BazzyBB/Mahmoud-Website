@@ -32,6 +32,28 @@ const workshopPhotos = [
     text: "Dark epoxy follows the wood’s natural openings, while the finished surface brings out the depth of the grain.",
     alt: "Finished wood tabletop with dark epoxy inlays resting on a padded workshop bench",
   },
+  {
+    image: "/Assets/workshop-white-oak-vanity-base.jpg",
+    width: 1149, height: 1600,
+    title: "Building the frame",
+    text: "A white oak base with tapered legs and a layered apron, dry-fitted and ready for sanding before the top goes on.",
+    alt: "Unfinished white oak base with tapered legs and a stacked apron frame standing on the workshop floor",
+    tall: true,
+  },
+  {
+    image: "/Assets/workshop-oak-block-layout.jpg",
+    width: 1600, height: 1200,
+    title: "Laying out the pattern",
+    text: "Hundreds of cut oak blocks are arranged by hand on the bench, staggered row by row before glue-up.",
+    alt: "Rows of cut oak blocks arranged in a staggered brick pattern on a workshop bench",
+  },
+  {
+    image: "/Assets/workshop-end-grain-mosaic.jpg",
+    width: 1600, height: 1200,
+    title: "Composing the mosaic",
+    text: "Maple, oak, walnut and cherry end-grain pieces are mixed and matched so every square shows its own colour and grain.",
+    alt: "End-grain mosaic tabletop of mixed maple, oak, walnut and cherry blocks being assembled on the workshop bench",
+  },
 ];
 
 export default function AboutUs() {
@@ -82,11 +104,11 @@ export default function AboutUs() {
                 <Eyebrow>Inside the Workshop</Eyebrow>
                 <h2 id="workshop-heading">The craft behind the finished piece.</h2>
               </div>
-              <p>A closer look at our workbench: slab preparation, a sculpted base and an epoxy tabletop. These workshop details show the work that goes into custom wood furniture.</p>
+              <p>A closer look at our workbench: slab preparation, sculpted bases, an epoxy tabletop and hand-laid wood mosaics. These workshop details show the work that goes into custom wood furniture.</p>
             </div>
             <div className="workshop-grid">
               {workshopPhotos.map((photo, index) => (
-                <figure className="workshop-photo" key={photo.image} data-reveal>
+                <figure className={`workshop-photo${photo.tall ? " workshop-photo--tall" : ""}`} key={photo.image} data-reveal>
                   <a href={photo.image} aria-label={`View full photo: ${photo.title}`}>
                     <img
                       src={img(photo.image, { w: 1000 })}
