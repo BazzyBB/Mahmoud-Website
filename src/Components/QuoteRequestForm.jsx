@@ -5,8 +5,7 @@ import { SITE } from '../data/site';
 import { Link } from 'react-router-dom';
 import Icon from './Icons';
 
-const initial = { name: '', email: '', phoneNumber: '', subject: '', projectType: 'Other', message: '', website: '' };
-const projectTypes = ['Live-edge & epoxy tables', 'Cabinets & built-ins', 'Jewelry & retail displays', 'Jeweler benches', 'Other'];
+const initial = { name: '', email: '', phoneNumber: '', subject: '', projectType: '', message: '', website: '' };
 
 export default function QuoteRequestForm({ compact = false }) {
   const { t } = useLanguage();
@@ -54,7 +53,7 @@ export default function QuoteRequestForm({ compact = false }) {
             </div>
             <div className="form-group"><label htmlFor="quote-phone">{t("Phone number")}</label><input id="quote-phone" name="phoneNumber" type="tel" autoComplete="tel" maxLength={40} value={fields.phoneNumber} onChange={change} placeholder="Optional" /><small>Only if you’d like to discuss your project by phone.</small></div></div>
             <div className="quote-form-section"><div className="quote-section-heading"><span aria-hidden="true">02</span><h3>The piece you have in mind</h3></div>
-            <div className="form-group"><label htmlFor="quote-type">{t("Project type")}</label><select id="quote-type" name="projectType" value={fields.projectType} onChange={change}>{projectTypes.map(type => <option key={type} value={type}>{t(type)}</option>)}</select></div>
+            <div className="form-group"><label htmlFor="quote-type">{t("Project type")}</label><input id="quote-type" name="projectType" maxLength={80} placeholder={t("For example, a live-edge dining table or kitchen cabinets")} value={fields.projectType} onChange={change} /></div>
             {!compact && <div className="form-group"><label htmlFor="quote-subject">{t("Project title")}</label><input id="quote-subject" name="subject" maxLength={200} placeholder={t("For example, a walnut dining table")} value={fields.subject} onChange={change} /></div>}
             <div className="form-group"><label htmlFor="quote-message">{t("Tell us about your project ")}<span className="required">*</span></label><textarea id="quote-message" name="message" rows={compact ? 4 : 6} required minLength={10} maxLength={5000} placeholder={t("Approximate dimensions, intended use, preferred materials, budget and timing…")} value={fields.message} onChange={change} aria-describedby="quote-message-help" /><div className="quote-message-help" id="quote-message-help"><small>Dimensions, materials, budget or timing — share what you know.</small><small>{fields.message.length.toLocaleString()} / 5,000</small></div></div></div>
             <div className="quote-honeypot" aria-hidden="true"><label htmlFor="quote-website">{t("Leave this field empty")}</label><input id="quote-website" name="website" tabIndex={-1} autoComplete="off" value={fields.website} onChange={change} /></div>
