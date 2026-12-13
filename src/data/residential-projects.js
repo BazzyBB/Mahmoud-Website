@@ -379,35 +379,5 @@ export const residentialProjects = [
       "For a similar bunk room, share the room dimensions, ceiling height and mattress sizes, along with the ages of the people who will use it. Ladder access, guardrail heights and structural details are planned against applicable safety guidance for your room."
     ],
     "seoDescription": "A solid wood bunk system with three sleeping levels, a central ladder, guardrails and individual reading lights. Explore cabinetry and woodworking with Live Wood Studio, Houston."
-  },
-  {
-    "slug": "complex-joinery-curved-oak-base",
-    "category": "Tables",
-    "tag": "Complex Joinery",
-    "title": "Complex Joinery: Curved Oak Table Base",
-    "shortTitle": "Complex Joinery: Curved Oak Base",
-    "summary": "A curved laminated oak base and angled cross brace are dry-fitted on the table saw before final assembly.",
-    "cover": "/Assets/workshop-base-assembly.jpg",
-    "images": [
-      "/Assets/workshop-base-assembly.jpg"
-    ],
-    "imageAlts": [
-      "Curved laminated oak table base with an angled cross brace dry-fitted on a workshop table saw"
-    ],
-    "specs": [
-      [
-        "Construction",
-        "Curved laminated oak with an angled cross brace"
-      ],
-      [
-        "Stage",
-        "Dry-fit before final assembly"
-      ]
-    ],
-    "description": [
-      "Thick laminations form a sweeping curved leg, joined to a straight top rail and an angled cross brace. Dry-fitting the parts on the table saw confirms the angles and how the base will carry the weight of the top before glue-up.",
-      "For a piece with complex joinery, share sketches, overall dimensions and the joints you want to feature. Wood species, loads and seasonal movement are discussed so the connections perform as well as they look."
-    ],
-    "seoDescription": "A curved laminated oak base and angled cross brace are dry-fitted on the table saw before final assembly. Explore cabinetry and woodworking with Live Wood Studio, Houston."
   }
 ];
