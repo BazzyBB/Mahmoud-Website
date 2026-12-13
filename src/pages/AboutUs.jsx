@@ -13,10 +13,10 @@ const materials = ["American black walnut", "White oak", "Red oak", "Hard maple"
 const workshopPhotos = [
   {
     image: "/Assets/workshop-slab-preparation.jpg",
-    width: 1208, height: 1596,
+    width: 1600, height: 1489,
     title: "Preparing the slab",
-    text: "A slab on the router sled, with its natural grain and openings still visible before the surface is finished.",
-    alt: "Wood slab beneath a router sled on the workshop bench, showing natural grain and openings",
+    text: "Walnut slabs set inside a pour frame, with their live edges and natural openings ready for the epoxy river.",
+    alt: "Walnut slabs with live edges and a natural opening arranged inside a wooden epoxy pour frame on the workshop bench",
   },
   {
     image: "/Assets/workshop-base-assembly.jpg",
