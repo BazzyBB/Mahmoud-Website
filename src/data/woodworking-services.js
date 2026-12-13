@@ -444,7 +444,7 @@ export const woodworkingServices = [
     "city": "houston",
     "related": [
       "custom-showcases",
-      "wood-staining-sealing",
+      "custom-mantels",
       "custom-desks"
     ],
     "meta": "Explore custom epoxy tables in Houston, from walnut river dining tables to mosaic designs. Discuss slab, resin, dimensions and finish with Live Wood Studio.",
@@ -549,7 +549,7 @@ export const woodworkingServices = [
     "city": "sugar-land",
     "related": [
       "custom-cabinets-closets",
-      "wood-staining-sealing",
+      "custom-mantels",
       "custom-desks"
     ],
     "meta": "View custom showcases and jewelry display cabinetry in Houston. Plan glass, lighting and staff access using real Live Wood Studio showroom projects.",
@@ -602,7 +602,7 @@ export const woodworkingServices = [
     "related": [
       "libraries-custom-built-ins",
       "custom-cabinets-closets",
-      "wood-staining-sealing"
+      "custom-mantels"
     ],
     "meta": "Plan custom wood desks in Houston around monitors, working height and cable access. Discuss a made-to-order workstation with Live Wood Studio.",
     "photoStatus": "related",
@@ -629,70 +629,18 @@ export const woodworkingServices = [
     ]
   },
   {
-    "slug": "wood-staining-sealing",
-    "path": "/Services/wood-staining-sealing",
-    "title": "Wood Staining & Sealing",
-    "project": "geometric-oak-block-epoxy-table",
-    "image": "/Assets/geometric-oak-epoxy-table-2.jpg",
-    "alt": "Side profile of a finished geometric oak and epoxy table",
-    "photoNote": "Finish reference: completed oak tabletop; not a before-and-after refinishing example.",
-    "summary": "Wood staining and sealing discussions based on timber condition, sample color, exposure and the way a surface is used.",
-    "heading": "Test the finish on the wood that matters",
-    "paragraphs": [
-      "A stain reacts to the timber beneath it, so a color name alone does not guarantee a match. Existing coatings, sanding and grain direction can change the result. Bring a physical sample or clear photographs and identify the wood where known.",
-      "For an existing piece, describe its current finish and any damaged areas. Compatibility and preparation should be reviewed before a new coating is selected. New woodwork can be sampled alongside flooring or cabinetry to compare tone in the actual room lighting.",
-      "Sealing should respond to use and exposure. An indoor tabletop, bathroom cabinet and covered outdoor surface do not face the same conditions. Discuss cure time and care instructions rather than assuming a finish makes every wood suitable for wet or exterior use."
-    ],
-    "choices": [
-      "Existing coating and surface condition",
-      "Physical color samples and lighting",
-      "Indoor or outdoor exposure and care"
-    ],
-    "question": "Can a new stain match my existing cabinetry?",
-    "answer": "A close match requires samples on suitable timber. Wood species, existing coatings, age and lighting affect appearance, so agree a sample rather than relying on a screen color.",
-    "city": "league-city",
-    "related": [
-      "epoxy-tables",
-      "custom-cabinets-closets",
-      "outdoor-kitchens"
-    ],
-    "meta": "Discuss wood staining and sealing in Houston. Compare sample color, existing coatings and exposure before selecting a finish with Live Wood Studio.",
-    "photoStatus": "finish-reference",
-    "seoTitle": "Wood Staining & Sealing in Houston, TX",
-    "h1": "Wood Staining & Sealing in Houston, TX",
-    "primaryKeyword": "wood staining and sealing Houston",
-    "supportingKeywords": [
-      "wood finish samples Houston",
-      "custom furniture finishes"
-    ],
-    "faqs": [
-      {
-        "q": "Can a new stain match my existing cabinetry?",
-        "a": "A close match requires samples on suitable timber. Wood species, existing coatings, age and lighting affect appearance, so agree a sample rather than relying on a screen color."
-      },
-      {
-        "q": "What affects the cost of wood staining & sealing?",
-        "a": "The proposal depends on timber condition, existing coatings, preparation and the required finish system. Send approximate dimensions, photographs and your budget range so the studio can define what is included before pricing."
-      },
-      {
-        "q": "Can staining make different wood species look identical?",
-        "a": "Stain can adjust color, but grain and absorption differ between species. Compare samples on suitable timber and agree an acceptable result without assuming an exact visual match."
-      }
-    ]
-  },
-  {
     "slug": "complex-joinery",
     "path": "/Services/complex-joinery",
     "title": "Complex Joinery",
-    "project": "live-edge-walnut-epoxy-river-dining-table",
-    "image": "/Assets/workshop-base-assembly.jpg",
-    "alt": "Curved laminated oak table base with an angled cross brace being dry-fitted on a workshop table saw",
-    "photoNote": "Project example: curved laminated oak table base during assembly in the studio workshop.",
+    "project": "geometric-oak-block-epoxy-table",
+    "image": "/Assets/geometric-oak-epoxy-table-2.jpg",
+    "alt": "Side profile of a finished geometric oak and epoxy table",
+    "photoNote": "Project example: finished geometric oak and epoxy table with precisely fitted block construction.",
     "summary": "Complex joinery for furniture and architectural woodwork: curved laminations, angled braces and precise connections designed to be seen.",
     "heading": "Connections designed to carry weight and to be admired",
     "paragraphs": [
       "Some pieces depend on joints that are as visible as the wood itself. Curved laminated legs, angled cross braces and multi-part bases need to be worked out before a single board is cut. Share the piece you have in mind, its overall dimensions and the loads it needs to carry so the joinery can be designed around real use.",
-      "The workshop photograph shows a curved oak base dry-fitted with an angled brace before final assembly. Dry-fitting confirms angles, alignment and how each part bears weight. For your project, discuss which connections should remain visible, which should be concealed and how the joinery relates to the tabletop, cabinet or frame it supports.",
+      "The finished geometric oak and epoxy table shows how many precisely cut oak blocks come together as one solid piece. Careful layout and dry-fitting confirm angles, alignment and how each part bears weight. For your project, discuss which connections should remain visible, which should be concealed and how the joinery relates to the tabletop, cabinet or frame it supports.",
       "Wood species, grain direction and seasonal movement all influence how a complex joint performs over time. Compare oak, walnut and mixed hardwoods for strength and appearance, and agree how the finished joinery will be protected. Precise work takes planning, so share your preferred timing early in the conversation."
     ],
     "choices": [
@@ -706,7 +654,7 @@ export const woodworkingServices = [
     "related": [
       "epoxy-tables",
       "custom-desks",
-      "wood-staining-sealing"
+      "custom-mantels"
     ],
     "meta": "Discuss complex joinery in Houston: curved laminations, angled braces and precise furniture bases. Plan your custom piece with Live Wood Studio.",
     "photoStatus": "direct",
@@ -757,7 +705,7 @@ export const woodworkingServices = [
     "city": "pearland",
     "related": [
       "pocket-doors",
-      "wood-staining-sealing",
+      "custom-mantels",
       "accent-walls"
     ],
     "meta": "Plan custom barn doors in Houston with cross-braced timber panels, sliding or hinged hardware and trim. Share your opening dimensions with Live Wood Studio.",
@@ -810,7 +758,7 @@ export const woodworkingServices = [
     "related": [
       "accent-walls",
       "libraries-custom-built-ins",
-      "wood-staining-sealing"
+      "custom-mantels"
     ],
     "meta": "Explore exposed wood ceilings and beam details in Houston. Discuss scale, lighting and structural scope using client woodwork photos from Live Wood Studio.",
     "photoStatus": "direct",
@@ -913,7 +861,7 @@ export const woodworkingServices = [
     "city": "league-city",
     "related": [
       "custom-cabinets-closets",
-      "wood-staining-sealing",
+      "custom-mantels",
       "floating-shelves"
     ],
     "meta": "Plan custom bathroom vanities in Houston around plumbing, wall support and storage. Explore client cabinetry references and request a Live Wood Studio quote.",
@@ -966,7 +914,7 @@ export const woodworkingServices = [
     "related": [
       "libraries-custom-built-ins",
       "accent-walls",
-      "wood-staining-sealing"
+      "custom-mantels"
     ],
     "meta": "Discuss custom fireplace mantels in Houston with the right profile, mounting and appliance clearances. Prepare your project brief with Live Wood Studio.",
     "photoStatus": "example",
@@ -1017,7 +965,7 @@ export const woodworkingServices = [
     "city": "friendswood",
     "related": [
       "custom-kitchens",
-      "wood-staining-sealing",
+      "custom-mantels",
       "custom-booths"
     ],
     "meta": "Explore custom outdoor kitchens in Houston using client project photos. Discuss weather exposure, appliances and cabinet planning with Live Wood Studio.",

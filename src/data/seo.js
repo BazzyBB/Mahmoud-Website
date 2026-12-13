@@ -5,7 +5,7 @@ import { serviceAreas } from './service-areas';
 
 export const SEO_PAGES = {
   '/': { title: 'Custom Woodworking & Furniture in Houston, TX', description: 'Custom woodworking and wood furniture in Houston, TX. Explore cabinets, built-ins and handcrafted tables with Live Wood Studio; request your project quote.' },
-  '/Services': { title: 'Houston Woodworking Services & Project Planning', description: 'Explore 20 Houston woodworking services: custom kitchens, cabinets, built-ins, doors, tables and outdoor kitchens. View project references and request a quote.' },
+  '/Services': { title: 'Houston Woodworking Services & Project Planning', description: 'Explore 19 Houston woodworking services: custom kitchens, cabinets, built-ins, doors, tables and outdoor kitchens. View project references and request a quote.' },
   '/Gallery': { title: 'Custom Furniture Portfolio in Houston', description: 'See walnut river tables, custom cabinetry, retail displays and jeweler benches built by Live Wood Studio in Houston. Explore photos and project details.' },
   '/AboutUs': { title: 'About Our Houston Woodworking Studio', description: 'Meet Live Wood Studio, crafting custom tables, cabinetry and display furniture for homeowners, designers and businesses throughout Greater Houston.' },
   '/Process': { title: 'Custom Furniture Design & Build Process', description: 'See how a custom woodworking project moves from consultation and wood selection to handcrafting, finishing and installation in Greater Houston.' },

@@ -446,8 +446,8 @@ const serviceFocus = {
   "sugar-land": ["custom-showcases", "custom-cabinets-closets", "epoxy-tables"],
   "the-woodlands": ["libraries-custom-built-ins", "rolling-ladders", "custom-cabinets-closets"],
   kingwood: ["custom-bunk-beds", "custom-cabinets-closets", "libraries-custom-built-ins"],
-  richmond: ["custom-staircases", "epoxy-tables", "wood-staining-sealing"],
-  galveston: ["outdoor-kitchens", "wood-staining-sealing", "epoxy-tables"],
+  richmond: ["custom-staircases", "epoxy-tables", "custom-mantels"],
+  galveston: ["outdoor-kitchens", "custom-mantels", "epoxy-tables"],
   magnolia: ["custom-desks", "custom-cabinets-closets", "epoxy-tables"],
 };
 
