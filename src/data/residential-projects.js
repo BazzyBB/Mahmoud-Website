@@ -381,38 +381,6 @@ export const residentialProjects = [
     "seoDescription": "A solid wood bunk system with three sleeping levels, a central ladder, guardrails and individual reading lights. Explore cabinetry and woodworking with Live Wood Studio, Houston."
   },
   {
-    "slug": "walnut-black-epoxy-tabletop",
-    "category": "Tables",
-    "tag": "Epoxy Tables",
-    "title": "Walnut & Black Epoxy Tabletop",
-    "shortTitle": "Walnut & Black Epoxy Tabletop",
-    "summary": "A walnut slab is flattened and shaped in the workshop, then finished with a black epoxy river and filled natural voids.",
-    "cover": "/Assets/workshop-epoxy-tabletop.jpg",
-    "images": [
-      "/Assets/workshop-epoxy-tabletop.jpg",
-      "/Assets/workshop-slab-preparation.jpg"
-    ],
-    "imageAlts": [
-      "Finished walnut tabletop with a black epoxy river and filled natural voids in the studio workshop",
-      "Walnut slab sections with natural voids laid out on a flattening table in the workshop"
-    ],
-    "specs": [
-      [
-        "Materials",
-        "Walnut with black epoxy"
-      ],
-      [
-        "Details",
-        "Diagonal river and filled natural voids"
-      ]
-    ],
-    "description": [
-      "A finished walnut top shows a diagonal black epoxy river and two filled natural voids, with the grain glowing around each resin line. A second workshop photograph shows walnut slab sections with natural voids laid out on the flattening table, the stage where edges and layout are decided.",
-      "For an epoxy table of your own, bring the intended dimensions, seating count and base preference. Slab selection, resin color and finish care are discussed before the layout is fixed."
-    ],
-    "seoDescription": "A walnut slab is flattened and shaped in the workshop, then finished with a black epoxy river and filled natural voids. Explore cabinetry and woodworking with Live Wood Studio, Houston."
-  },
-  {
     "slug": "complex-joinery-curved-oak-base",
     "category": "Tables",
     "tag": "Complex Joinery",

@@ -277,8 +277,7 @@ export const additionalServiceAreas = [
       1
     ],
     "projectSlugs": [
-      "barn-doors",
-      "walnut-black-epoxy-tabletop"
+      "barn-doors"
     ],
     "nearby": [
       "pearland",
